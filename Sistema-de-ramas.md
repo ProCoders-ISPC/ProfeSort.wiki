@@ -1,6 +1,3 @@
-# Branch Strategy 
-
-
 ## Estrategia de Ramificación Git
 Nuestro sistema de ramas está diseñado para mantener un flujo de trabajo organizado y eficiente. A continuación, se describen las diferentes ramas y su propósito.
 
