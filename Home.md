@@ -63,96 +63,64 @@
 
 <hr>
 
-<h2 id="sistema-de-ramas">Sistema de ramas</h2>
-<p>
-  Esta sección presentará una guía breve sobre cómo se organizarán las ramas del repositorio. Esta convención buscará mantener un flujo de trabajo ordenado y facilitar la integración del código.
-</p>
 
-<hr>
-
-<h2 id="requerimientos">Requerimientos (IEEE 830) + Backlog</h2>
-<p>
-  En esta sección se incluirá la documentación de requerimientos del sistema basada en el estándar IEEE 830, junto con el backlog de funcionalidades que guiará el desarrollo del proyecto.
-</p>
-
-<hr>
-
-<h2 id="reuniones">Novedades del equipo y reuniones</h2>
-<p>
-  Aquí se documentarán los encuentros del equipo, los acuerdos alcanzados, decisiones importantes y novedades generales que impacten en el desarrollo.
-</p>
-
-<hr>
 
 <h2 id="convenciones">Convenciones de nomenclatura y escritura del proyecto</h2>
 
-<h3>HTML Semántico</h3>
+<h2>HTML Semántico</h3>
 
   <p>
   Para este proyecto se utilizará <strong>HTML Semántico</strong> con el objetivo de organizar el contenido de manera más clara, accesible y eficiente. 
   Se dará prioridad al uso adecuado de etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> y <code>&lt;footer&gt;</code>, evitando el uso excesivo de elementos genéricos como <code>&lt;div&gt;</code>, salvo en situaciones en que sea indispensable.
 </p>
 
-<h3>Convención de Nombres en CSS con BEM</h3>
+<h2>Convención de Nombres en CSS con BEM</h3>
   <p>
   En cuanto a la escritura de estilos CSS, el equipo ha decidido implementar la metodología <strong>BEM (Block Element Modifier)</strong>. 
   Esta convención de nomenclatura permitirá mantener el código ordenado, predecible y fácil de escalar a medida que el proyecto crezca. 
   Las clases seguirán el formato <code>bloque__elemento--modificador</code>, promoviendo una estructura clara en el HTML y facilitando la comprensión entre todos los desarrolladores del equipo.</p>
 
-<h3>Convenciones de Nombres en JavaScript</h3>
+<h2>Convención de Nombres en Python y Django</h2>
+<p>
+Para el desarrollo backend con <strong>Python y Django</strong>, se seguirá la convención oficial de estilo <strong>PEP8</strong>. 
+Esto permitirá mantener un código limpio, uniforme y fácil de mantener dentro del equipo. 
+Las principales reglas que aplicaremos serán:
+</p>
+<ul>
+  <li><strong>Archivos y carpetas:</strong> nombres en minúscula, separados por guiones bajos (<code>user_profile.py</code>).</li>
+  <li><strong>Clases:</strong> PascalCase (<code>UserProfile</code>, <code>ProductView</code>).</li>
+  <li><strong>Funciones, métodos y variables:</strong> snake_case (<code>get_user_data()</code>, <code>user_email</code>).</li>
+  <li><strong>Constantes:</strong> MAYÚSCULAS_SEPARADAS_POR_GUIONES_BAJOS (<code>MAX_USERS</code>).</li>
+</ul>
 
-<h4>- CamelCase para Variables</h4>
-<p>Las variables deben nombrarse utilizando la convención <strong>camelCase</strong>. En esta convención, la primera palabra comienza con minúscula, y las siguientes palabras empiezan con mayúscula.</p>
-<p>El uso de <strong>camelCase</strong> permite que el nombre de la variable sea legible y fácilmente comprensible, a la vez que mantiene una estructura consistente en todo el proyecto.</p>
-
-<h4>- PascalCase para Clases</h4>
-<p>Las clases deben nombrarse utilizando la convención <strong>PascalCase</strong>, en la cual todas las palabras comienzan con mayúscula, incluyendo la primera.</p>
-<p>Usar <strong>PascalCase</strong> para las clases hace que se distingan claramente de las variables y funciones, mejorando la organización del código y su legibilidad.</p>
-
-<h4>- UPPER_CASE para Constantes</h4>
-<p>Las constantes deben escribirse en <strong>UPPER_CASE</strong> (mayúsculas), utilizando guiones bajos para separar las palabras. Esto hace que las constantes sean fácilmente identificables en el código.</p>
-<p>La convención <strong>UPPER_CASE</strong> permite que las constantes se destaquen del resto del código, lo que es útil cuando se desea enfatizar que un valor no debe modificarse.</p>
 
 <h1>Nomenclatura Angular</h1>
 
 <h2>Archivos y carpetas</h2>
+<p>Los archivos se nombran en minúscula y separados por puntos:</p>
 <ul>
-  <li>Módulos: <code>nombre.module.ts</code></li>
-  <li>Componentes: <code>nombre.component.ts</code>, <code>nombre.component.html</code>, <code>nombre.component.scss</code></li>
-  <li>Servicios: <code>nombre.service.ts</code></li>
-  <li>Interfaces: <code>nombre.interface.ts</code></li>
-  <li>Pipes: <code>nombre.pipe.ts</code></li>
-  <li>Directivas: <code>nombre.directive.ts</code></li>
-  <li>Modelos: <code>nombre.model.ts</code></li>
-</ul>
-<p>Los nombres de archivos se escriben en minúscula, separados por puntos.</p>
-
-<h2>Clases</h2>
-<ul>
-  <li>PascalCase: ejemplo <code>UserService</code>, <code>LoginComponent</code>, <code>AppModule</code>.</li>
+  <li>Módulo: <code>nombre.module.ts</code></li>
+  <li>Componente: <code>nombre.component.ts/html/scss</code></li>
+  <li>Servicio: <code>nombre.service.ts</code></li>
+  <li>Interface: <code>nombre.interface.ts</code></li>
+  <li>Pipe: <code>nombre.pipe.ts</code></li>
+  <li>Directiva: <code>nombre.directive.ts</code></li>
+  <li>Modelo: <code>nombre.model.ts</code></li>
 </ul>
 
-<h2>Selectores de componentes</h2>
+<h2>Convenciones de código</h2>
 <ul>
-  <li>Prefijo seguido de nombre en kebab-case. Ejemplo: <code>app-user-profile</code>.</li>
-</ul>
-
-<h2>Variables, métodos y propiedades</h2>
-<ul>
-  <li>camelCase: ejemplo <code>userName</code>, <code>getUserData()</code>, <code>formGroup</code>.</li>
-</ul>
-
-<h2>Rutas</h2>
-<ul>
-  <li>kebab-case: ejemplo <code>/user-profile</code>, <code>/admin/dashboard</code>.</li>
+  <li><strong>Clases:</strong> PascalCase (<code>UserService</code>, <code>LoginComponent</code>)</li>
+  <li><strong>Variables, métodos y propiedades:</strong> camelCase (<code>userName</code>, <code>getUserData()</code>)</li>
+  <li><strong>Selectores de componentes:</strong> prefijo + nombre en kebab-case (<code>app-user-profile</code>)</li>
+  <li><strong>Rutas:</strong> kebab-case (<code>/user-profile</code>)</li>
 </ul>
 
 <h2>Buenas prácticas</h2>
 <ul>
-  <li>Un archivo <code>.ts</code> debe contener una sola clase pública.</li>
-  <li>Organizar los componentes, servicios y modelos en carpetas por funcionalidad.</li>
-  <li>Las propiedades privadas pueden iniciar con <code>_</code>, aunque no es obligatorio.</li>
+  <li>Una clase pública por archivo <code>.ts</code>.</li>
+  <li>Organizar archivos en carpetas según su funcionalidad.</li>
+  <li>Propiedades privadas: se puede usar prefijo <code>_</code> (opcional).</li>
 </ul>
-
 
 
