@@ -64,4 +64,26 @@
 
 <hr>
 
+<h2 id="sistema-de-ramas">Sistema de ramas</h2>
+<p>
+  Esta sección presentará una guía breve sobre cómo se organizarán las ramas del repositorio. Esta convención buscará mantener un flujo de trabajo ordenado y facilitar la integración del código.
+</p>
+
+<hr>
+
+<h2 id="requerimientos">Requerimientos (IEEE 830) + Backlog</h2>
+<p>
+  En esta sección se incluirá la documentación de requerimientos del sistema basada en el estándar IEEE 830, junto con el backlog de funcionalidades que guiará el desarrollo del proyecto.
+</p>
+
+<hr>
+
+<h2 id="reuniones">Novedades del equipo y reuniones</h2>
+<p>
+  Aquí se documentarán los encuentros del equipo, los acuerdos alcanzados, decisiones importantes y novedades generales que impacten en el desarrollo.
+</p>
+
+<hr>
+
+
 
