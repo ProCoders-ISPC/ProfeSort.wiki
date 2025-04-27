@@ -100,5 +100,18 @@
   Esta convención de nomenclatura permitirá mantener el código ordenado, predecible y fácil de escalar a medida que el proyecto crezca. 
   Las clases seguirán el formato <code>bloque__elemento--modificador</code>, promoviendo una estructura clara en el HTML y facilitando la comprensión entre todos los desarrolladores del equipo.</p>
 
+<h3>Convenciones de Nombres en JavaScript</h3>
+
+<h4>- CamelCase para Variables</h4>
+<p>Las variables deben nombrarse utilizando la convención <strong>camelCase</strong>. En esta convención, la primera palabra comienza con minúscula, y las siguientes palabras empiezan con mayúscula.</p>
+<p>El uso de <strong>camelCase</strong> permite que el nombre de la variable sea legible y fácilmente comprensible, a la vez que mantiene una estructura consistente en todo el proyecto.</p>
+
+<h4>- PascalCase para Clases</h4>
+<p>Las clases deben nombrarse utilizando la convención <strong>PascalCase</strong>, en la cual todas las palabras comienzan con mayúscula, incluyendo la primera.</p>
+<p>Usar <strong>PascalCase</strong> para las clases hace que se distingan claramente de las variables y funciones, mejorando la organización del código y su legibilidad.</p>
+
+<h4>- UPPER_CASE para Constantes</h4>
+<p>Las constantes deben escribirse en <strong>UPPER_CASE</strong> (mayúsculas), utilizando guiones bajos para separar las palabras. Esto hace que las constantes sean fácilmente identificables en el código.</p>
+<p>La convención <strong>UPPER_CASE</strong> permite que las constantes se destaquen del resto del código, lo que es útil cuando se desea enfatizar que un valor no debe modificarse.</p>
 
 
