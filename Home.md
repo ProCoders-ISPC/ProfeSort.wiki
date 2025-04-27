@@ -114,4 +114,46 @@
 <p>Las constantes deben escribirse en <strong>UPPER_CASE</strong> (mayúsculas), utilizando guiones bajos para separar las palabras. Esto hace que las constantes sean fácilmente identificables en el código.</p>
 <p>La convención <strong>UPPER_CASE</strong> permite que las constantes se destaquen del resto del código, lo que es útil cuando se desea enfatizar que un valor no debe modificarse.</p>
 
+<h1>Nomenclatura Angular</h1>
+
+<h2>Archivos y carpetas</h2>
+<ul>
+  <li>Módulos: <code>nombre.module.ts</code></li>
+  <li>Componentes: <code>nombre.component.ts</code>, <code>nombre.component.html</code>, <code>nombre.component.scss</code></li>
+  <li>Servicios: <code>nombre.service.ts</code></li>
+  <li>Interfaces: <code>nombre.interface.ts</code></li>
+  <li>Pipes: <code>nombre.pipe.ts</code></li>
+  <li>Directivas: <code>nombre.directive.ts</code></li>
+  <li>Modelos: <code>nombre.model.ts</code></li>
+</ul>
+<p>Los nombres de archivos se escriben en minúscula, separados por puntos.</p>
+
+<h2>Clases</h2>
+<ul>
+  <li>PascalCase: ejemplo <code>UserService</code>, <code>LoginComponent</code>, <code>AppModule</code>.</li>
+</ul>
+
+<h2>Selectores de componentes</h2>
+<ul>
+  <li>Prefijo seguido de nombre en kebab-case. Ejemplo: <code>app-user-profile</code>.</li>
+</ul>
+
+<h2>Variables, métodos y propiedades</h2>
+<ul>
+  <li>camelCase: ejemplo <code>userName</code>, <code>getUserData()</code>, <code>formGroup</code>.</li>
+</ul>
+
+<h2>Rutas</h2>
+<ul>
+  <li>kebab-case: ejemplo <code>/user-profile</code>, <code>/admin/dashboard</code>.</li>
+</ul>
+
+<h2>Buenas prácticas</h2>
+<ul>
+  <li>Un archivo <code>.ts</code> debe contener una sola clase pública.</li>
+  <li>Organizar los componentes, servicios y modelos en carpetas por funcionalidad.</li>
+  <li>Las propiedades privadas pueden iniciar con <code>_</code>, aunque no es obligatorio.</li>
+</ul>
+
+
 
