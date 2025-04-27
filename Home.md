@@ -12,19 +12,19 @@
   <ul style="list-style: none; padding-left: 0;">
     <li>
       <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Sistema-de-ramas">Sistema de ramas</a><br>
-      <small>Para ver cómo organizamos las ramas de nuestro proyecto.</small>
+      <small>Aquí se puede ver como organizamos las ramas de nuestro proyecto.</small>
     </li>
     <li>
       <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Requerimientos-(IEEE-830)-----Backlog">Requerimientos (IEEE 830) + Backlog</a><br>
-      <small>Encontrá la documentación y el listado de funcionalidades que vamos a desarrollar.</small>
+      <small>Aquí se encuentra la documentación y el listado de funcionalidades que vamos a desarrollar.</small>
     </li>
     <li>
       <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Novedades-del-equipo-y-reuniones">Novedades del equipo y reuniones</a><br>
-      <small>Accedé a los resúmenes de nuestras reuniones y decisiones importantes.</small>
+      <small>Aquí se puede observar los resúmenes de nuestras reuniones y decisiones importantes.</small>
     </li>
     <li>
       <a href="#convenciones">Convenciones de nomenclatura y escritura del proyecto</a><br>
-      <small>Revisá nuestras reglas de nomenclatura y estilo para HTML, CSS, Angular y Python/Django.</small>
+      <small>Aquí se encuentran las reglas de nomenclatura y estilo que utilizaremos para HTML, CSS, Angular y Python/Django.</small>
     </li>
   </ul>
 </div>
