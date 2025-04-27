@@ -35,3 +35,48 @@ Contiene los últimos cambios en la app que se preparan para la próxima publica
 ### FEATURE
 Ramas de funcionalidades para organizar y gestionar el desarrollo de nuevas características de manera aislada.
 - ¿Quién puede pushear? Todos los desarrolladores del equipo.
+
+
+
+## Convención de nombres de ramas
+Todos los nombres deben ser escritos en minúscula.
+
+
+- Ramas de feature: feature/<etapa del trabajo + - + seccion del sitio> (por ejemplo, feature/maqueta-home, feature/frontend-about)
+- Ramas de release: release/<versión> (por ejemplo, release/1.2.0)
+- Ramas de hotfix: hotfix/<versión> (por ejemplo, hotfix/1.2.1)
+
+
+## Flujo de Trabajo
+
+
+### Flujo Básico
+
+
+1. Se desarrollan nuevas funcionalidades en ramas feature/.
+2. Las ramas feature/ completadas se fusionan a develop.
+3. Cuando develop acumula suficientes cambios, se crea una rama release/.
+4. Tras realizar pruebas y ajustes en release/, se fusiona a main y también a develop.
+5. Para correcciones urgentes, se crea una rama hotfix/ desde main.
+6. Los hotfix/ se fusionan tanto a main como a develop.
+## Convenciones de Nomenclatura
+
+
+- *Ramas de feature*: feature/<etapa-seccion>
+  - Ejemplos: feature/maqueta-home, feature/frontend-about
+- *Ramas de release*: release/<versión>
+  - Ejemplo: release/1.2.0
+- *Ramas de hotfix*: hotfix/<versión>
+  - Ejemplo: hotfix/1.2.1
+
+
+## Resumen de Permisos
+
+
+| Rama    | ¿Quién puede pushear?                                            |
+|---------|------------------------------------------------------------------|
+| main    | Solo Scrum Master o líder técnico                                |
+| hotfix  | Scrum Master, líder técnico o miembro capacitado según urgencia  |
+| release | Responsable de la release                                        |
+| develop | Todos los desarrolladores                                        |
+| feature | Todos los desarrolladores                                        |
