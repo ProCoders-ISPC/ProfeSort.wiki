@@ -85,5 +85,20 @@
 
 <hr>
 
+<h2 id="convenciones">Convenciones de nomenclatura y escritura del proyecto</h2>
+
+<h3>HTML Semántico</h3>
+
+  <p>
+  Para este proyecto se utilizará <strong>HTML Semántico</strong> con el objetivo de organizar el contenido de manera más clara, accesible y eficiente. 
+  Se dará prioridad al uso adecuado de etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> y <code>&lt;footer&gt;</code>, evitando el uso excesivo de elementos genéricos como <code>&lt;div&gt;</code>, salvo en situaciones en que sea indispensable.
+</p>
+
+<h3>Convención de Nombres en CSS con BEM</h3>
+  <p>
+  En cuanto a la escritura de estilos CSS, el equipo ha decidido implementar la metodología <strong>BEM (Block Element Modifier)</strong>. 
+  Esta convención de nomenclatura permitirá mantener el código ordenado, predecible y fácil de escalar a medida que el proyecto crezca. 
+  Las clases seguirán el formato <code>bloque__elemento--modificador</code>, promoviendo una estructura clara en el HTML y facilitando la comprensión entre todos los desarrolladores del equipo.</p>
+
 
 
