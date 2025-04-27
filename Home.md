@@ -24,7 +24,7 @@
     </li>
     <li>
       <a href="#convenciones">Convenciones de nomenclatura y escritura del proyecto</a><br>
-      <small>Revisá nuestras reglas para escribir código claro y consistente en HTML, CSS y Angular.</small>
+      <small>Revisá nuestras reglas de nomenclatura y estilo para HTML, CSS, Angular y Python/Django.</small>
     </li>
   </ul>
 </div>
