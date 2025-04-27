@@ -57,9 +57,10 @@ Todos los nombres deben ser escritos en minúscula.
 5. Para correcciones urgentes, se crea una rama hotfix/ desde main.
 6. Los hotfix/ se fusionan tanto a main como a develop.
 ## Convenciones de Nomenclatura
+Los nombres de las ramas se deben escribir en minúscula y en Inglés, por ej: "Develop" o "Domuntation"
 
-
-- *Ramas de feature*: feature/<etapa-seccion>
+- *Ramas de feature*:
+ feature/<etapa-seccion>
   - Ejemplos: feature/maqueta-home, feature/frontend-about
 - *Ramas de release*: release/<versión>
   - Ejemplo: release/1.2.0
