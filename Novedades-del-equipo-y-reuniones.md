@@ -1,6 +1,6 @@
 ## Registro de Integrantes
 
-| Nombre y Apellido      | DNI          | Usuario de Git          | Usuario Guthub          |
+| Nombre y Apellido      | DNI          | Usuario de Git          | Usuario Github          |
 |-------------------------|-------------|------------------------|------------------------|
 | Laura Zarate            | 34.560.193  | lauzarg                | https://github.com/lauzarg  |
 | Cristian Vargas         | 36.232.100  | Cristian Isaac Vargas  |  https://github.com/Malvadapapa    |
