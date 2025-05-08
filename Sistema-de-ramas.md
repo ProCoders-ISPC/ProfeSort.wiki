@@ -1,80 +1,65 @@
-## Estrategia de Ramificación Git
-Nuestro sistema de ramas está diseñado para mantener un flujo de trabajo organizado y eficiente. A continuación, se describen las diferentes ramas y su propósito.
+<h1>Sistema de Ramas - GitFlow</h1>
 
+<h2>Objetivo del Sistema de Ramas</h2>
 
-### MAIN
-Como rama principal que refleja el código de producción (es decir, llegará a nuestros clientes), debe contener el código más estable y libre de errores críticos. Esta rama estará protegida de merges accidentales; solo el Scrum Master o el líder podrá fusionar a través de los releases de versión.
-- Despliegue: esta rama se utiliza para desplegar el código en entornos de producción.
-- Historial de versiones: las versiones se marcan aquí, proporcionando un historial claro de releases.
-- ¿Quién puede pushear? Solo el Scrum Master o el líder técnico.
+<p>El propósito de este sistema es ordenar el desarrollo colaborativo entre los miembros del equipo, asegurando la estabilidad del código, el seguimiento del avance individual y la correcta integración final del sistema.</p>
 
+---
 
-### HOTFIX
-Esta rama solo va a ser creada para parches urgentes en producción, aislando la corrección de bugs críticos sin interrumpir el flujo de desarrollo.
-- ¿Quién puede pushear? El Scrum Master o el líder, o cualquier miembro del equipo con capacidad de resolver el problema según la urgencia.
+<h2>Estructura de Ramas Principal</h2>
 
+<ul>
+  <li><strong>main</strong>: rama de <strong>producción</strong>, contiene solo versiones completamente estables y listas para entrega.</li>
+  <li><strong>release</strong>: rama <strong>transitoria</strong> usada para pruebas finales antes de pasar a <code>main</code>.</li>
+  <li><strong>develop</strong>: rama de <strong>desarrollo general</strong>, contiene la integración más actual del proyecto. Es la base para las subramas de cada desarrollador.</li>
+</ul>
 
-### RELEASE
-Una vez acumulados ciertos cambios en la rama de desarrollo que nos permitan completar una o varias historias de usuario o momentos antes de terminar el sprint vamos a crear esta rama para integrar los cambios desde la rama develop (rama con contenido mas raciente) a la rama Main (rama con el codigo mas estable) tambien nos permitiria realizar pruebas de integración y ajustes finales, asegurando que la versión esté libre de fallos antes de ser desplegada en producción. Es una fase intermedia entre el desarrollo y el despliegue.
-- Aislamiento de pruebas: posibilita pruebas exhaustivas en un entorno aislado antes de que los cambios lleguen a producción.
-- Corrección de errores: facilita la identificación y corrección de errores menores pasados por alto durante el desarrollo.
-- Estabilidad garantizada: asegura que el código que se despliega sea la versión más estable y libre de errores.
-- ¿Quién puede pushear? El responsable de la release (puede o no ser el Scrum Master).
+---
 
+<h2>Subramas por Desarrollador</h2>
 
-### DEVELOP
-Contiene los últimos cambios en la app que se preparan para la próxima publicación. Es la zona de integración donde se combinan y prueban todas las nuevas funcionalidades, mejoras y resolución de fallos.
-- Integración continua: una vez completadas sus tareas, los desarrolladores integran su rama de trabajo aquí.
-- Preparación para el lanzamiento: cuando el código en develop está listo, se crea una rama de release desde develop.
-- ¿Quién puede pushear? Todos los desarrolladores del equipo.
+<p>Cada integrante del equipo desarrollará sus tareas en una subrama que nace desde <code>develop</code>. Esto nos permite trabajar de manera aislada, ordenada y con mayor claridad de responsabilidades.</p>
 
+<h4>Nombres de las subramas:</h4>
 
-### FEATURE
-Ramas de funcionalidades para organizar y gestionar el desarrollo de nuevas características de manera aislada.
-- ¿Quién puede pushear? Todos los desarrolladores del equipo.
+<pre><code>develop/juanpablosanchez
+develop/juangioda
+develop/cristianvargas
+develop/laurazarate
+develop/karinaquinteros
+develop/danielpaez
+</code></pre>
 
+<p><strong>Regla:</strong> cada desarrollador <em>solo realiza commits en su subrama</em>.</p>
 
+---
 
-## Convención de nombres de ramas
-Todos los nombres deben ser escritos en minúscula.
+<h2>Flujo de Trabajo Propuesto</h2>
 
+<ol>
+  <li>Crear subrama personal desde <code>develop</code>:
+    <pre><code>git checkout develop
+git pull origin develop
+git checkout -b develop/juanpablo
+</code></pre>
+  </li>
 
-- Ramas de feature: feature/<etapa del trabajo + - + seccion del sitio> (por ejemplo, feature/maqueta-home, feature/frontend-about)
-- Ramas de release: release/<versión> (por ejemplo, release/1.2.0)
-- Ramas de hotfix: hotfix/<versión> (por ejemplo, hotfix/1.2.1)
+  <li>Trabajar y hacer commits en la subrama personal.</li>
 
+  <li>Una vez que una tarea está lista:
+    <ul>
+      <li>Hacer merge a <code>develop</code> mediante Pull Request (PR).</li>
+      <li>Otro integrante revisa el PR.</li>
+      <li>Si todo está correcto, se aprueba y se fusiona a <code>develop</code>.</li>
+    </ul>
+  </li>
 
-## Flujo de Trabajo
-
-
-### Flujo Básico
-
-
-1. Se desarrollan nuevas funcionalidades en ramas feature/.
-2. Las ramas feature/ completadas se fusionan a develop.
-3. Cuando develop acumula suficientes cambios, se crea una rama release/.
-4. Tras realizar pruebas y ajustes en release/, se fusiona a main y también a develop.
-5. Para correcciones urgentes, se crea una rama hotfix/ desde main.
-6. Los hotfix/ se fusionan tanto a main como a develop.
-## Convenciones de Nomenclatura
-Los nombres de las ramas se deben escribir en minúscula y en Inglés, por ej: "Develop" o "Domuntation"
-
-- *Ramas de feature*:
- feature/<etapa-seccion>
-  - Ejemplos: feature/maqueta-home, feature/frontend-about
-- *Ramas de release*: release/<versión>
-  - Ejemplo: release/1.2.0
-- *Ramas de hotfix*: hotfix/<versión>
-  - Ejemplo: hotfix/1.2.1
-
-
-## Resumen de Permisos
-
-
-| Rama    | ¿Quién puede pushear?                                            |
-|---------|------------------------------------------------------------------|
-| main    | Solo Scrum Master o líder técnico                                |
-| hotfix  | Scrum Master, líder técnico o miembro capacitado según urgencia  |
-| release | Responsable de la release                                        |
-| develop | Todos los desarrolladores                                        |
-| feature | Todos los desarrolladores                                        |
+  <li>Cuando se cumple un conjunto de tareas y el proyecto está estable:
+    <ul>
+      <li>Se crea una rama <code>release</code> desde <code>develop</code>.</li>
+      <li>Se hacen pruebas finales.</li>
+      <li>Si está todo OK, se fusiona a <code>main</code>.</li>
+    </ul>
+  </li>
+</ol>
+<p><strong>Advertencia:</strong> antes de comenzar a trabajar, asegurarse de estar en la subrama correspondiente ejecutando <code>git branch</code> o <code>git status</code>. Evitar accidentalmente hacer commits en ramas equivocadas.</p>
