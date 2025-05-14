@@ -25,7 +25,7 @@ En la reunión del día 4 de Mayo a las 22hs, se llevó a cabo una sesión de pl
 
 
 
-#  Daily – 13 de mayo, 22:00 hs
+##  Daily – 13 de mayo, 22:00 hs
 Participantes:
 
 Juan Ignacio Gioda
