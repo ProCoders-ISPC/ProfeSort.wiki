@@ -36,7 +36,7 @@ Karina Quintero
 
 Daniel Nicolás Paez
 
-Cristian Isaac Vargas
+Cristian Isaac Vargas (ausente)
 
 Durante esta daily, cada integrante compartió el estado actual de su trabajo, avances logrados, y tareas en curso y futuras:
 
