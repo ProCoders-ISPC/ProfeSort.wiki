@@ -49,3 +49,6 @@ Cada miembro indicó en qué parte del desarrollo se encuentra trabajando actual
 ## Próximos pasos:
 Se definieron las tareas que se abordarán en los próximos días, con especial foco en mantener el ritmo del sprint y anticipar posibles bloqueos.
 
+## Evidencia Nro 2:
+[Listado de participantes](https://docs.google.com/document/d/1evpSQ5g1xjmPkeqzGlS5bw9Xdmjbd_3HNTt7Ebb7G4I/edit?usp=sharing)
+
