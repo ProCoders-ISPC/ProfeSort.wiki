@@ -1,5 +1,5 @@
 ## Requerimientos IEEE830
-Este documento es una Especificación de Requisitos de Software (ERS) para un sistema llamado "ProfeSort", desarrollado para el Plan FinEs (programa de finalización de estudios). Detalla el propósito, alcance y objetivos del sistema, que busca digitalizar y optimizar los procesos administrativos y académicos que actualmente se realizan manualmente. El documento describe los requisitos funcionales, roles de usuario (Administrador/Docente), características específicas como gestión de estudiantes, materias y métricas, así como el product backlog con historias de usuario priorizadas. Está estructurado según el estándar IEEE 830 y elaborado por un equipo de seis estudiantes de la Tecnicatura Superior en Desarrollo de Software del ISPC:
+Este documento presenta los requisitos del sistema "ProfeSort", una herramienta pensada para digitalizar y mejorar la gestión académica y administrativa del Plan FinEs. Incluye los objetivos del proyecto, el alcance, los roles de usuario y las funcionalidades principales, como la gestión de estudiantes, materias. También se detallan historias de usuario priorizadas en un Product Backlog, todo estructurado según el estándar IEEE 830.
 
 [DOC_IEEE830](https://docs.google.com/document/d/1Osv55kUOm_wKG8wk4YbA78e6thbA-4u9/edit?usp=sharing&ouid=102631386685152412186&rtpof=true&sd=true)
 
