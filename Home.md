@@ -15,7 +15,7 @@
       <small>Aquí se puede observar los resúmenes de nuestras reuniones y decisiones importantes.</small>
     </li>
     <li>
-      <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Requerimientos-(IEEE-830)-----Backlog">Requerimientos (IEEE 830) + Backlog</a><br>
+      <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Especificación-de-Requerimientos">Especificación de Requerimientos</a><br>
       <small>Aquí se encuentra la documentación y el listado de funcionalidades que vamos a desarrollar.</small>
     </li>
     <li>
