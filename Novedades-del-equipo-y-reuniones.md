@@ -18,9 +18,11 @@ Participantes:
 
 Juan Ignacio Gioda
 
+Laura Micaela Zárate 
+
 Juan Pablo Sánchez Brandán
 
-Karina Quintero
+Karina del Valle Quinteros
 
 Daniel Nicolás Paez
 
