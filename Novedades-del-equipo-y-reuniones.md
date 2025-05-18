@@ -26,15 +26,15 @@ Cristian Isaac Vargas (ausente)
 
 Durante esta daily, cada integrante compartió el estado actual de su trabajo, avances logrados, y tareas en curso y futuras:
 
-## Avances:
+### Avances:
 Se discutieron los progresos individuales y en equipo, destacando las funcionalidades o partes del sistema que ya se completaron o están en revisión.
 
-## Trabajo actual:
+### Trabajo actual:
 Cada miembro indicó en qué parte del desarrollo se encuentra trabajando actualmente, incluyendo aspectos de desarrollo, documentación o pruebas, según el rol de cada uno.
 
-## Próximos pasos:
+### Próximos pasos:
 Se definieron las tareas que se abordarán en los próximos días, con especial foco en mantener el ritmo del sprint y anticipar posibles bloqueos.
 
-## Evidencia Nro 2:
+# Evidencia Nro 2:
 [Listado de participantes](https://docs.google.com/document/d/1evpSQ5g1xjmPkeqzGlS5bw9Xdmjbd_3HNTt7Ebb7G4I/edit?usp=sharing)
 
