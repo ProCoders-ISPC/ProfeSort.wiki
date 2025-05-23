@@ -5,15 +5,11 @@ Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con l
 ## 1. ✔ Desarrollo Técnico
 
 🔲 El código ha sido escrito, versionado y fusionado en la rama main o equivalente del repositorio.
-
 🔲  Se cumplen todos los criterios de aceptación definidos en la Historia de Usuario.
-
 🔲  El código cumple con las normas de estilo acordadas por el equipo (convenciones de nombres, etc.).
-
 🔲  No se introdujeron errores nuevos en funcionalidades existentes.
 
 ## 2. 🧪 Pruebas
 
 🔲 Las funcionalidades fueron probadas manualmente en el entorno local.
-
 🔲 El testeo fue validado por al menos un integrante diferente al autor del código (principio de revisión cruzada).
