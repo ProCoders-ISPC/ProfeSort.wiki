@@ -26,3 +26,24 @@ Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con l
 
 🔲 Los textos y etiquetas en la UI están revisados y sin errores ortográficos.
 
+## 4. 📘 Documentación
+
+🔲 La Historia de Usuario está actualizada y marcada como Completada.
+
+🔲 Se actualizó la documentación técnica y funcional en caso de cambios relevantes.
+
+🔲 Se documentó cualquier decisión técnica que afecte al desarrollo futuro (en README o Wiki).
+
+## 5. 🔒 Seguridad y Accesos
+
+🔲 El acceso a la funcionalidad está correctamente restringido según el rol del usuario (Docente/Admin).
+
+🔲 Se respetan los principios mínimos de seguridad en validación de datos y almacenamiento de credenciales.
+
+## 6. 🚀 Despliegue
+
+🔲 La funcionalidad está desplegada en el entorno de staging o producción.
+
+🔲 El equipo fue notificado sobre la nueva versión disponible.
+
+
