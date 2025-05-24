@@ -1,10 +1,12 @@
-# 🚀  Proyecto FullStack
-
 <div align="center">
 
-![Procoders Logo](https://img.shields.io/badge/Procoders-%3C/%3E-f9a825?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTggNkwxMiAxMEw4IDE0IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBkPSJNMTYgNkwxMiAxMEwxNiAxNCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+)
+# 🚀  Proyecto FullStack
+### Equipo Procoders
 
-# *ProfeSort*
+
+<img src="https://github.com/user-attachments/assets/6f81e590-839f-420d-8e37-7f89e911a6e6" alt="Procoders Logo" width="300">
+
+# * Proyecto ProfeSort*
 ### Documentación oficial del equipo Procoders
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue?style=flat-square)
