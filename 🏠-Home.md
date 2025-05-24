@@ -24,6 +24,8 @@
 > Este proyecto permite aplicar los conocimientos adquiridos en el módulo *FullStack I*, integrando desarrollo frontend y backend, y promoviendo soluciones tecnológicas con impacto en la vida diaria.
 
 ---
+## 🎯 *Objetivos del Proyecto*
+---
 
 ## 👥 *Equipo de Desarrolladores*
 
@@ -97,7 +99,7 @@
 
 ---
 
-## 🎯 *Objetivos del Proyecto*
+
 
 ---
 
