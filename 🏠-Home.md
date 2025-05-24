@@ -76,10 +76,11 @@
 <td width="50%">
 
 #### 📖 *Especificaciones*
-- [📋 Novedades del equipo y reuniones](#novedades)
-- [📄 Especificación de Requerimientos](#especificacion)
-- [🌳 Sistema de ramas](#sistema-ramas)
+- [📋 Novedades del equipo y reuniones](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%97%93%EF%B8%8F-Novedades-del-equipo-y-reuniones)
+- [📄 Especificación de Requerimientos](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos)
+- [🌳 Sistema de ramas](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%96%87%EF%B8%8F-Sistema-de-ramas)
 - [📏 Convenciones de nomenclatura](#convenciones)
+
 
 </td>
 <td width="50%">
@@ -163,4 +164,3 @@ Las principales reglas que aplicaremos serán:
 
 ---
 
-## 🎯 *Objetivos del Proyecto*
