@@ -1,139 +1,97 @@
-<h1>Wiki - Proyecto Procoders</h1>
-
-<p>
-  Bienvenido a la documentación oficial del proyecto ProfeSort del equipo <strong>Procoders</strong>.<br>
-</p>
-
-
-<hr>
-
-<div align="center">
-  <h2>📂 Índice de contenidos</h2>
-  <ul style="list-style: none; padding-left: 0;">
-    <li>
-      <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Novedades-del-equipo-y-reuniones">Novedades del equipo y reuniones</a><br>
-      <small>Aquí se puede observar los resúmenes de nuestras reuniones y decisiones importantes.</small>
-    </li>
-    <li>
-      <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Especificación-de-Requerimientos">Especificación de Requerimientos</a><br>
-      <small>Aquí se encuentra la documentación y el listado de funcionalidades que vamos a desarrollar.</small>
-    </li>
-    <li>
-      <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Sistema-de-ramas">Sistema de ramas</a><br>
-      <small>Aquí se puede ver como organizamos las ramas de nuestro proyecto.</small>
-    </li>
-    <li>
-      <a href="#convenciones">Convenciones de nomenclatura y escritura del proyecto</a><br>
-      <small>Aquí se encuentran las reglas de nomenclatura y estilo que utilizaremos para HTML, CSS, Angular y Python/Django.</small>
-    </li>
-  </ul>
-</div>
-
-<hr>
+# 🚀  Proyecto FullStack
 
 <div align="center">
 
-  <h2>Equipo de Desarrollo</h2>
+![Procoders Logo](https://img.shields.io/badge/Procoders-%3C/%3E-f9a825?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTggNkwxMiAxMEw4IDE0IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBkPSJNMTYgNkwxMiAxMEwxNiAxNCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+)
 
-  <table>
-    <tr>
-      <td>
-        <a href="https://github.com/Malvadapapa" target="_blank">Cristian Vargas</a><br>
-        <strong>Scrum Master</strong><br>
-        <a href="mailto:cristian.v62@gmail.com">cristian.v62@gmail.com</a>
-      </td>
-      <td>
-        <a href="https://github.com/danicba03" target="_blank">Daniel Paez</a><br>
-        Desarrollador<br>
-        <a href="mailto:dani.mercadolibre03@gmail.com">dani.mercadolibre03@gmail.com</a>
-      </td>
-      <td>
-        <a href="https://github.com/juangioda" target="_blank">Juan Ignacio Gioda</a><br>
-        Desarrollador<br>
-        <a href="mailto:juangioda@gmail.com">juangioda@gmail.com</a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/JPsanchezbrandan" target="_blank">Juan Pablo Sánchez</a><br>
-        Desarrollador<br>
-        <a href="mailto:jpsanchezbrandan@gmail.com">jpsanchezbrandan@gmail.com</a>
-      </td>
-      <td>
-        <a href="https://github.com/KaryQuinteros" target="_blank">Karina Quinteros</a><br>
-        Desarrolladora<br>
-        <a href="mailto:karinaq38@gmail.com">karinaq38@gmail.com</a>
-      </td>
-      <td>
-        <a href="https://github.com/lauzarg" target="_blank">Laura Zarate</a><br>
-        Desarrolladora<br>
-        <a href="mailto:lauzarg@gmail.com">lauzarg@gmail.com</a>
-      </td>
-    </tr>
-  </table>
+# *ProfeSort*
+### Documentación oficial del equipo Procoders
+
+![Version](https://img.shields.io/badge/version-1.0.0-blue?style=flat-square)
+![Status](https://img.shields.io/badge/status-active-success?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-informational?style=flat-square)
 
 </div>
 
-<hr>
+---
+
+## 📋 *Información del Proyecto*
+
+> *Bienvenido* a la documentación oficial del proyecto *ProfeSort* del equipo Procoders.
+> 
+> Este proyecto permite aplicar los conocimientos adquiridos en el módulo *FullStack I*, integrando desarrollo frontend y backend, y promoviendo soluciones tecnológicas con impacto en la vida diaria.
+
+---
+
+## 👥 *Equipo de Desarrolladores*
+
+<div align="center">
+
+| *Participantes* | *Rol* | *Perfil* |
+|:-----------------:|:-------:|:----------:|
+| *Laura Zarate* | ![Scrum Master](https://img.shields.io/badge/SCRUM_MASTER-👑-f39c12?style=for-the-badge) ![Dev](https://img.shields.io/badge/DEV-💻-8b4513?style=for-the-badge) | [![GitHub](https://img.shields.io/badge/GitHub-Profile-24292e?style=for-the-badge&logo=github)](https://github.com/rodrigovaldez) |
+| *Juan Pablo Sanchez Brandan* | ![Dev](https://img.shields.io/badge/DEV-💻-8b4513?style=for-the-badge) | [![GitHub](https://img.shields.io/badge/GitHub-Profile-24292e?style=for-the-badge&logo=github)](https://github.com/francoarece) |
+| *Cristian Vargas* | ![Dev](https://img.shields.io/badge/DEV-💻-8b4513?style=for-the-badge) | [![GitHub](https://img.shields.io/badge/GitHub-Profile-24292e?style=for-the-badge&logo=github)](https://github.com/magalibechis) |
+| *Daniel Paez* | ![Dev](https://img.shields.io/badge/DEV-💻-8b4513?style=for-the-badge) | [![GitHub](https://img.shields.io/badge/GitHub-Profile-24292e?style=for-the-badge&logo=github)](https://github.com/elianadilorenzo) |
+| *Karina Quinteros* | ![Dev](https://img.shields.io/badge/DEV-💻-8b4513?style=for-the-badge) | [![GitHub](https://img.shields.io/badge/GitHub-Profile-24292e?style=for-the-badge&logo=github)](https://github.com/jimenagallegillo) |
+| *Juan Ignacio Gioda* | ![Dev](https://img.shields.io/badge/DEV-💻-8b4513?style=for-the-badge) | [![GitHub](https://img.shields.io/badge/GitHub-Profile-24292e?style=for-the-badge&logo=github)](https://github.com/giannagiavarini) |
 
 
+</div>
 
-<h2 id="convenciones">Convenciones de nomenclatura y escritura del proyecto</h2>
+---
 
-<h2>HTML Semántico</h3>
+## 🛠 *Stack Tecnológico*
 
-  <p>
-  Para este proyecto se utilizará <strong>HTML Semántico</strong> con el objetivo de organizar el contenido de manera más clara, accesible y eficiente. 
-  Se dará prioridad al uso adecuado de etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> y <code>&lt;footer&gt;</code>, evitando el uso excesivo de elementos genéricos como <code>&lt;div&gt;</code>, salvo en situaciones en que sea indispensable.
-</p>
+<div align="center">
 
-<h2>Convención de Nombres en CSS con BEM</h3>
-  <p>
-  En cuanto a la escritura de estilos CSS, el equipo ha decidido implementar la metodología <strong>BEM (Block Element Modifier)</strong>. 
-  Esta convención de nomenclatura permitirá mantener el código ordenado, predecible y fácil de escalar a medida que el proyecto crezca. 
-  Las clases seguirán el formato <code>bloque__elemento--modificador</code>, promoviendo una estructura clara en el HTML y facilitando la comprensión entre todos los desarrolladores del equipo.</p>
+### *Frontend*
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
 
-<h2>Convención de Nombres en Python y Django</h2>
-<p>
-Para el desarrollo backend con <strong>Python y Django</strong>, se seguirá la convención oficial de estilo <strong>PEP8</strong>. 
-Esto permitirá mantener un código limpio, uniforme y fácil de mantener dentro del equipo. 
-Las principales reglas que aplicaremos serán:
-</p>
-<ul>
-  <li><strong>Archivos y carpetas:</strong> nombres en minúscula, separados por guiones bajos (<code>user_profile.py</code>).</li>
-  <li><strong>Clases:</strong> PascalCase (<code>UserProfile</code>, <code>ProductView</code>).</li>
-  <li><strong>Funciones, métodos y variables:</strong> snake_case (<code>get_user_data()</code>, <code>user_email</code>).</li>
-  <li><strong>Constantes:</strong> MAYÚSCULAS_SEPARADAS_POR_GUIONES_BAJOS (<code>MAX_USERS</code>).</li>
-</ul>
+### *Backend*
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
+### *Herramientas*
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![VSCode](https://img.shields.io/badge/VSCode-0078d4.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-<h1>Nomenclatura Angular</h1>
+</div>
 
-<h2>Archivos y carpetas</h2>
-<p>Los archivos se nombran en minúscula y separados por puntos:</p>
-<ul>
-  <li>Módulo: <code>nombre.module.ts</code></li>
-  <li>Componente: <code>nombre.component.ts/html/scss</code></li>
-  <li>Servicio: <code>nombre.service.ts</code></li>
-  <li>Interface: <code>nombre.interface.ts</code></li>
-  <li>Pipe: <code>nombre.pipe.ts</code></li>
-  <li>Directiva: <code>nombre.directive.ts</code></li>
-  <li>Modelo: <code>nombre.model.ts</code></li>
-</ul>
+---
 
-<h2>Convenciones de código</h2>
-<ul>
-  <li><strong>Clases:</strong> PascalCase (<code>UserService</code>, <code>LoginComponent</code>)</li>
-  <li><strong>Variables, métodos y propiedades:</strong> camelCase (<code>userName</code>, <code>getUserData()</code>)</li>
-  <li><strong>Selectores de componentes:</strong> prefijo + nombre en kebab-case (<code>app-user-profile</code>)</li>
-  <li><strong>Rutas:</strong> kebab-case (<code>/user-profile</code>)</li>
-</ul>
+## 📚 *Documentación del Proyecto*
 
-<h2>Buenas prácticas</h2>
-<ul>
-  <li>Una clase pública por archivo <code>.ts</code>.</li>
-  <li>Organizar archivos en carpetas según su funcionalidad.</li>
-  <li>Propiedades privadas: se puede usar prefijo <code>_</code> (opcional).</li>
-</ul>
+### 🔥 *Secciones Principales*
 
+<table>
+<tr>
+<td width="50%">
 
+#### 📖 *Especificaciones*
+- [📋 Novedades del equipo y reuniones](#novedades)
+- [📄 Especificación de Requerimientos](#especificacion)
+- [🌳 Sistema de ramas](#sistema-ramas)
+- [📏 Convenciones de nomenclatura](#convenciones)
+
+</td>
+<td width="50%">
+
+#### 🛠 *Desarrollo*
+- [🌐 HTML Semántico](#html-semantico)
+- [🎨 Convención BEM para CSS](#bem-css)
+- [🐍 Convención Python/Django](#python-django)
+- [⚡ Nomenclatura Angular](#angular)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎯 *Objetivos del Proyecto*
