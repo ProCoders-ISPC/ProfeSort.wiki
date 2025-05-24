@@ -17,3 +17,12 @@ Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con l
 🔲 Las funcionalidades fueron probadas manualmente en el entorno local.
 
 🔲 El testeo fue validado por al menos un integrante diferente al autor del código (principio de revisión cruzada).
+
+3. 🎨 Diseño
+
+🔲 La interfaz fue implementada respetando el diseño aprobado por el equipo.
+
+🔲 Es totalmente funcional en dispositivos móviles y navegadores estándar.
+
+🔲 Los textos y etiquetas en la UI están revisados y sin errores ortográficos.
+
