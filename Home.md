@@ -4,7 +4,10 @@
 ### Equipo Procoders
 
 
-<img src="https://github.com/user-attachments/assets/6f81e590-839f-420d-8e37-7f89e911a6e6" alt="Procoders Logo" width="300">
+<img src="https://github.com/user-attachments/assets/7ea4c95b-ea07-425b-a2eb-3fb4b047b09d" alt="Procoders Logo" width="400">
+
+
+
 
 # * Proyecto ProfeSort*
 ### Documentación oficial del equipo Procoders
@@ -58,7 +61,7 @@
 ### *Backend*
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+
 
 ### *Herramientas*
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
