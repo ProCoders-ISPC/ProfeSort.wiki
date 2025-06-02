@@ -35,3 +35,29 @@ Durante esta daily, cada integrante compartió el estado actual de su trabajo, a
 #  Evidencia Nro 2:
 [Listado de participantes](https://docs.google.com/document/d/1evpSQ5g1xjmPkeqzGlS5bw9Xdmjbd_3HNTt7Ebb7G4I/edit?usp=sharing)
 
+## Retro - 28 de Mayo 14:30 hs
+
+Participaron:
+
+Juan Ignacio Gioda,
+Laura Micaela Zárate, 
+Juan Pablo Sánchez Brandán,
+Karina del Valle Quinteros,
+Daniel Nicolás Paez,
+Cristian Isaac Vargas 
+
+ Lo que fue bien 
+- El equipo mostró un buen desempeño grupal y compromiso.
+
+- Todos los integrantes pudieron expresar sus ideas de forma respetuosa y participativa.
+
+Lo que se puede mejorar 
+- La comunicación en algunos momentos fue poco clara, lo que podría generar confusiones en tareas asignadas.
+
+- Se detectó falta de práctica conjunta en algunos módulos del proyecto.
+
+Próximos pasos 
+- Acordar espacios breves semanales para repasar el trabajo de cada integrante.
+
+- Mejorar el uso de herramientas colaborativas para evitar duplicidad o tareas solapadas.
+
