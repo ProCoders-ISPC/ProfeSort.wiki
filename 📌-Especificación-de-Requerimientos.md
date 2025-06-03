@@ -12,3 +12,6 @@ El documento presenta el Product Backlog del sistema ProfeSort, estructurado med
 
 [Caso de Uso: ProfeSort](https://drive.google.com/file/d/12Rw0FOUmToYyWl0aR1O4fneV4Op4Fpi0/view?usp=sharing)
 
+## Diagrama de Clases
+[Diagrama de Clases: ProfeSort] 
+
