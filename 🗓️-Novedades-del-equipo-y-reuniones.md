@@ -51,6 +51,8 @@ Cristian Isaac Vargas
 
 - Todos los integrantes pudieron expresar sus ideas de forma respetuosa y participativa.
 
+- Crsitian Vargas expreso que no podia seguir en su rol de Scrum Master, por lo que se llevo a votacion, saliendo Laura Zarate como nueva en el rol. 
+
 Lo que se puede mejorar 
 - La comunicación en algunos momentos fue poco clara, lo que podría generar confusiones en tareas asignadas.
 
@@ -60,4 +62,5 @@ Próximos pasos
 - Acordar espacios breves semanales para repasar el trabajo de cada integrante.
 
 - Mejorar el uso de herramientas colaborativas para evitar duplicidad o tareas solapadas.
+
 
