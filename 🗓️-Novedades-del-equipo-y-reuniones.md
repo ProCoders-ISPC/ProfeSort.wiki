@@ -63,4 +63,6 @@ Próximos pasos
 
 - Mejorar el uso de herramientas colaborativas para evitar duplicidad o tareas solapadas.
 
+[Mural de la retro](https://app.mural.co/t/procoders6468/m/procoders6468/1747696503485/8f0b0ce5d5c4d27e40e67ef0693c65f3241dba90)
+
 
