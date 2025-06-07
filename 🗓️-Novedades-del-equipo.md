@@ -1,0 +1,111 @@
+### 🗓️ Daily - 29 de abril, 22:00 hs
+
+**Participantes:** Todos los integrantes del equipo.
+
+**Resumen de la reunión:**
+
+Durante la reunión se debatió sobre el **diseño de la página web** y se realizó una breve discusión sobre cómo se aplicará **CSS** para darle estilo al sitio. También se definió qué parte del proyecto abordará cada integrante. 
+
+> Cabe aclarar que esta asignación no implica una división estricta del trabajo: cada miembro será responsable de su sección asignada, pero manteniendo siempre una **visión integral del proyecto** y colaborando cuando sea necesario.
+
+Otro tema abordado fue el uso de **GitFlow** como estrategia para organizar el repositorio y el flujo de trabajo colaborativo.
+
+Además, se analizó en conjunto un documento que detalla las **tareas ya completadas** y aquellas que aún están **pendientes**.
+
+Finalmente, se inició el trabajo con las **Historias de Usuario**, con el objetivo de preparar la **reunión de planificación (planning)**, la cual fue programada para el día **sábado 3 de mayo**.
+
+
+
+## 🗓️ Planning - 4 de mayo
+
+**Hora:** 22:00 hs   
+**Participantes:**
+Karina Quinteros,  Laura Zárate, Juan Pablo Sánchez Brandan, Juan Ignacio Gioda, Daniel Nicolás Páez
+
+### Resumen de la reunión
+
+Se llevó a cabo la sesión de **planificación del Sprint**, liderada por Karina Quinteros, en reemplazo del Scrum Master Cristian Vargas, quien no pudo participar por razones laborales.
+
+Durante el encuentro, se leyeron y analizaron las **Historias de Usuario** que formarán parte del Sprint actual. Posteriormente, se realizó una **Planning Poker**, utilizando la **escala de Fibonacci** para estimar la complejidad de las tareas. Esta dinámica permitió asignar puntajes más representativos, aclarar dudas y comprender mejor el nivel de dificultad de las distintas actividades.
+
+La reunión concluyó con el acuerdo de retomar conversaciones durante la semana siguiente, con el objetivo de **asignar las tareas de forma equitativa**. Se acordó que cada grupo de trabajo (de aproximadamente dos personas) tendrá una **carga balanceada de trabajo** basada en el promedio de puntos estimados, buscando una distribución justa y eficiente del esfuerzo durante el Sprint.
+
+---
+
+## 🔄 Cambio de estrategia: trabajo por historias en lugar de tareas
+
+Durante el desarrollo del proyecto, se identificó que la metodología basada en tareas individuales no se adaptaba adecuadamente a la dinámica del equipo.
+
+Por esta razón, se decidió cambiar el enfoque de trabajo:  
+En lugar de dividir el proyecto en pequeñas tareas, se optó por trabajar **por historias de usuario completas**, asignando **una historia por dupla de trabajo** (dos integrantes por sección).
+
+Este nuevo enfoque busca mejorar la **organización, la responsabilidad compartida** y la **coherencia del desarrollo** de cada parte del proyecto.
+
+
+
+## 🗓️ Daily – 13 de mayo, 22:00 hs
+
+**Participantes:**
+
+- Juan Ignacio Gioda  
+- Laura Micaela Zárate  
+- Juan Pablo Sánchez Brandán  
+- Karina del Valle Quinteros  
+- Daniel Nicolás Páez  
+- Cristian Isaac Vargas *(ausente)*
+
+### Resumen de la reunión
+
+Durante esta daily, cada integrante compartió el estado actual de su trabajo, los avances logrados, así como las tareas en curso y futuras.
+
+- Se discutieron los **progresos individuales y del equipo**, destacando las funcionalidades o secciones del sistema que ya se completaron o que se encuentran en revisión.
+
+- Cada miembro indicó en qué parte del desarrollo está trabajando actualmente, incluyendo tareas relacionadas con **desarrollo, documentación o pruebas**, según el rol asignado.
+
+- Se definieron las **tareas a abordar en los próximos días**, con especial foco en **mantener el ritmo del Sprint** y **anticipar posibles bloqueos** que puedan afectar el cumplimiento de los objetivos.
+
+
+
+## 🗓️ Retrospectiva - 28 de mayo, 14:30 hs
+
+**Participantes:**
+Todos los  miembros del equipo. 
+
+### ✅ Lo que fue bien
+
+- El equipo mostró un **buen desempeño grupal y compromiso**.
+- Todos los integrantes pudieron **expresar sus ideas de forma respetuosa y participativa**.
+- Cristian Vargas comunicó que no podía continuar en su rol de **Scrum Master**, por lo que se realizó una votación. Como resultado, **Laura Zárate** fue elegida para asumir ese rol.
+
+### 🔧 Lo que se puede mejorar
+
+- La **comunicación** fue poco clara en algunos momentos, lo que podría generar confusión respecto a las tareas asignadas.
+- Se detectó **falta de práctica conjunta** en algunos módulos del proyecto.
+
+### 🔜 Próximos pasos
+
+- Acordar **espacios breves semanales** para repasar el trabajo de cada integrante.
+- **Mejorar el uso de herramientas colaborativas** (como Git, tableros u otros medios) para evitar **duplicidad o solapamiento de tareas**.
+
+[Mural de la retro](https://app.mural.co/t/procoders6468/m/procoders6468/1747696503485/8f0b0ce5d5c4d27e40e67ef0693c65f3241dba90)
+
+
+
+## 🗓️ Daily Meeting - 3 de junio
+
+**Participantes:** Todos los miembros del equipo
+
+### 📝 Resumen de la reunión
+
+Durante la daily, cada integrante compartió los **avances individuales** en relación a las **Historias de Usuario** asignadas y el desarrollo de sus **portafolios personales**. Se intercambiaron **comentarios constructivos** y se identificaron algunos **bloqueos** que están afectando el progreso del equipo.
+
+### 🚧 Impedimentos detectados
+
+- Se evidenció un **bloqueo en la HU05**, lo que está limitando el avance de ciertas tareas.
+
+### ✅ Acciones tomadas
+
+- Tras la reunión, el equipo se comprometió a **colaborar activamente** para superar este obstáculo, ofreciendo **apoyo conjunto** y organizando **espacios de ayuda específica** para destrabar el desarrollo.
+
+
+
