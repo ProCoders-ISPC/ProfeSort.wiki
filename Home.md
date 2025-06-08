@@ -81,9 +81,12 @@
 <td width="50%">
 
 #### 📖 *Especificaciones*
-- [📋 Novedades del equipo y reuniones](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%97%93%EF%B8%8F-Novedades-del-equipo-y-reuniones)
-- [📄 Especificación de Requerimientos](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos)
-- [🌳 Sistema de ramas](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%96%87%EF%B8%8F-Sistema-de-ramas)
+- [🎨 Maquetado Figma](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%A8-Maquetado-Figma)
+- [🎯Definición of Done](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done)
+- [📅 Diagrama de clases](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%85-Diagrama-de-clases)
+- [📌 Especificación de Requerimientos](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos)
+- [🖇️ Sistema de ramas](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%96%87%EF%B8%8F-Sistema-de-ramas)
+- [🫂 Novedades del equipo](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo)
 - [📏 Convenciones de nomenclatura](#convenciones)
 
 
