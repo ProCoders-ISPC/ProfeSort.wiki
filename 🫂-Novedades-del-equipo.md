@@ -108,4 +108,27 @@ Durante la daily, cada integrante compartió los **avances individuales** en rel
 - Tras la reunión, el equipo se comprometió a **colaborar activamente** para superar este obstáculo, ofreciendo **apoyo conjunto** y organizando **espacios de ayuda específica** para destrabar el desarrollo.
 
 
+***
 
+
+# 🗓️ Planning - 12 de agosto
+
+Hora: 22:00 hs
+Participantes: Karina Quinteros, Laura Zárate, Juan Pablo Sánchez Brandan, Juan Ignacio Gioda, Daniel Nicolás Páez.
+
+📌 Resumen de la reunión
+
+Se llevó a cabo la sesión de planificación del Sprint 3, liderada por la Scrum Master Laura Zarate. 
+
+Durante la reunión:
+
+Se revisaron y analizaron las Historias de Usuario (HU01–HU06) que integran el Sprint, con foco en la implementación del SPA en Angular.
+
+Se realizó una Planning Poker con la escala de Fibonacci para estimar la complejidad de cada tarea. Esta dinámica permitió aclarar dudas, consensuar criterios y asignar puntajes más representativos.
+
+A partir de las estimaciones, se acordó la distribución de tareas entre los integrantes, garantizando un balance en la carga de trabajo.
+
+
+📌 Cierre
+
+La reunión concluyó con el acuerdo de mantener comunicación durante la semana para dar seguimiento a los avances y resolver bloqueos. Se definió que cada integrante será responsable de su tarea principal, y que todos colaborarán en la documentación y el mantenimiento del Kanban.
