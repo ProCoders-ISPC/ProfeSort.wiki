@@ -3,4 +3,5 @@ Este diagrama fue elaborado utilizando la herramienta StarUML, un software espec
 
 [Diagrama de Clases: ProfeSort](https://docs.google.com/document/d/1Z6hSCBfDanv7zv0e9_8Izv4KmgCSadEgbOgfKPjUhrU/edit?usp=sharing)
 
-![ClassDiagram1](https://github.com/user-attachments/assets/910aa216-c9b1-458b-8701-ffdb5714638f)
+<img width="1689" height="948" alt="diagrama" src="https://github.com/user-attachments/assets/50a698dc-75c2-4b29-8c2b-9e4df2397793" />
+
