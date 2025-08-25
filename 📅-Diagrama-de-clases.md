@@ -5,4 +5,9 @@ Este diagrama fue elaborado utilizando la herramienta StarUML, un software espec
 
 <img width="1690" height="897" alt="DiagramaDeClases" src="https://github.com/user-attachments/assets/67bb8f14-d0d9-4535-ab09-589e9eaba581" />
 
+# Diagrama de módulos/paquetes #
+<img width="1033" height="626" alt="diagramaDePaquetes" src="https://github.com/user-attachments/assets/3ff5828f-0472-4653-a2d9-9208438925d1" />
+
+
+
 
