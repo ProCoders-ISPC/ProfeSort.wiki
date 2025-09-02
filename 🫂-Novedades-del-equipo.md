@@ -132,3 +132,20 @@ A partir de las estimaciones, se acordó la distribución de tareas entre los in
 📌 Cierre
 
 La reunión concluyó con el acuerdo de mantener comunicación durante la semana para dar seguimiento a los avances y resolver bloqueos. Se definió que cada integrante será responsable de su tarea principal, y que todos colaborarán en la documentación y el mantenimiento del Kanban.
+
+# 🗓️ Daily - 02/09
+
+Hora: 20:00
+Participantes: Laura Micaela Zárate, Karina del Valle Quintero, Juan Pablo Sánchez Brandán, Juan Ignacio Gioda, Daniel Nicolás Paez
+
+Objetivo general:
+Reemplazar servicios mock por consumo real de API REST (HTTPClient), integrar BD, eliminar hardcodeo y documentar avances en Wiki/README.
+
+📌 Resumen de la reunion
+
+Queda pendiente completar la integración total con la API REST, eliminando datos hardcodeados. Es necesario conectar los paneles y formularios (docentes, estudiantes, materias, perfil de docente y autenticación) con sus endpoints correspondientes, incluyendo validaciones de respuestas.
+
+También falta terminar de ajustar rutas privadas según roles mediante guards e interceptores, actualizar el modelo lógico/físico de la base de datos y reflejar estos cambios en la documentación de la Wiki y README.
+
+
+
