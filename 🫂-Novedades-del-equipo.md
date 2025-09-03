@@ -133,6 +133,35 @@ A partir de las estimaciones, se acordó la distribución de tareas entre los in
 
 La reunión concluyó con el acuerdo de mantener comunicación durante la semana para dar seguimiento a los avances y resolver bloqueos. Se definió que cada integrante será responsable de su tarea principal, y que todos colaborarán en la documentación y el mantenimiento del Kanban.
 
+
+# 🗓️ Planning - 26 de agosto
+
+Hora: 22:00 hs
+Participantes: Karina Quinteros, Laura Zárate, Juan Pablo Sánchez Brandan, Juan Ignacio Gioda, Daniel Nicolás Páez.
+Ausentes: Cristian Vargas.
+
+📌 Temas tratados
+
+Lectura y revisión del Goal del Sprint 4
+
+Se repasó el objetivo general del sprint para asegurarnos de que todos comprendan el alcance esperado.
+
+Creación de nuevas tareas
+
+Se identificaron y definieron nuevas tareas necesarias para avanzar con el objetivo del sprint.
+
+Asignación de puntajes (estimación de esfuerzo)
+
+A cada tarea se le asignó un puntaje según su complejidad y el tiempo estimado de desarrollo.
+
+📌 Cierre
+
+Se logró consenso en la priorización de las tareas.
+
+Cristian fue notificado y se le compartirá el resumen para que esté al tanto de lo trabajado y de sus tareas.
+
+
+
 # 🗓️ Daily - 02/09
 
 Hora: 20:00
