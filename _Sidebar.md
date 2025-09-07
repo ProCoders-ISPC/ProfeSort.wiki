@@ -1,14 +1,13 @@
 # 📚 Wiki Proyecto ProfeSort
 
 ## 🏠 Home
-- [🚀 Proyecto FullStack](Home)
-- [📋 Información del Proyecto](Home#Información-del-Proyecto)
-- [🎯 Objetivos del Proyecto](Objetivos-del-Proyecto)
+- [🚀 Proyecto FullStack](https://github.com/ProCoders-ISPC/ProfeSort/wiki#-proyecto-fullstack)
+
 
 ---
 
 ## 💻 Desarrollo
-  - [🌐 HTML Semántico](HTML-Semántico)
+  - [🌐 HTML Semántico](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Desarrollo)
   - [🎨 Convención de Nombres en CSS con BEM](Convención-BEM)
   - [🐍 Convención de Nombres en Python y Django](Convención-Python-Django)
   - [⚡ Nomenclatura Angular](Nomenclatura-Angular)
@@ -17,11 +16,12 @@
 ---
 
 ## 👥 Equipo de Desarrolladores
-- [Equipo de desarrolladores](Equipo-de-desarrolladores)
+- [Equipo de desarrolladores](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Equipo-de-Desarrolladores)
 
 ---
 
 ## 🛠️ Stack Tecnológico
+- 
 
 - [Frontend](Frontend)
 - [Backend](Backend)
@@ -55,26 +55,24 @@
 
 ## 🎨 Maquetado Figma
 - [Maquetado en Figma](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%A8-Maquetado-Figma)
-* [Figma] (https://www.figma.com/proto/JQxsNF8m9M7C0zU8hawxFl/PROFESORT?node-id=204-2&t=SEzQdvdi2lqrBPKI-1)
+
 
 ---
 
 ## ✅ Definición of Done
-- [1. Desarrollo Técnico](Definición-of-Done#desarrollo-técnico)
-- [2. Pruebas](Definición-of-Done#pruebas)
-- [3. Diseño](Definición-of-Done#diseño)
-- [4. Documentación](Definición-of-Done#documentación)
-- [5. Seguridad y Accesos](Definición-of-Done#seguridad-y-accesos)
-- [6. Despliegue](Definición-of-Done#despliegue)
+- Definicion of Done] (https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done)
+- [Sprint 2](Sprint-2)
+- [Sprint 3](Sprint-3)
+- [Sprint 4](Sprint-4)
+- [Sprint 5](Sprint-5)
+
+
 
 ---
 
 ## 📐 Diagrama de Clases
-- [Gestión Usuarios](Diagrama-de-clases#gestión-usuarios)
-- [Académico](Diagrama-de-clases#académico)
-- [Evaluaciones](Diagrama-de-clases#evaluaciones)
-- [Asistencia](Diagrama-de-clases#asistencia)
-- [Gestores](Diagrama-de-clases#gestores)
+- [Diagrama de clases](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%85-Diagrama-de-clases)
+
 
 ---
 
@@ -86,10 +84,8 @@
 ---
 
 ## 🌳 Sistema de Ramas
-- [GitFlow](Sistema-de-ramas#gitflow)
-- [Estructura de Ramas Principal](Sistema-de-ramas#estructura-de-ramas-principal)
-- [Subramas por Desarrollador](Sistema-de-ramas#subramas-por-desarrollador)
-- [Flujo de Trabajo Propuesto](Sistema-de-ramas#flujo-de-trabajo-propuesto)
+- [Sistema de Ramas](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%96%87%EF%B8%8F-Sistema-de-ramas)
+
 
 ---
 
