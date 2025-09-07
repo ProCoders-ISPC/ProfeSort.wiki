@@ -21,10 +21,35 @@
 
 ---
 
-## 🛠 Stack Tecnológico
+## 🛠️ Stack Tecnológico
+
 - [Frontend](Frontend)
 - [Backend](Backend)
 - [Herramientas](Herramientas)
+
+### 📊 Informe de Carga Docente - Documentación Técnica
+- [Descripción General](Descripcion-General)
+- [Arquitectura del Sistema](Arquitectura-del-Sistema)
+
+#### 🔎 Componentes involucrados:
+- [Flujo de Generación del Informe](Flujo-de-Generacion-del-Informe)
+- [Formato de Datos](Formato-de-Datos)
+- [API Endpoints](API-Endpoints)
+- [Implementación Frontend](Implementacion-Frontend)
+
+#### 👨‍🏫 Componente AdminDocente
+- [Propiedades principales](Propiedades-principales)
+- [Métodos principales](Metodos-principales)
+
+- [Configuración del Mock Server](Configuracion-Mock-Server)
+
+### ⚡ Servidor básico
+- [Manejo de Errores](Manejo-de-Errores)
+- [Ejemplos de Uso](Ejemplos-de-Uso)
+- [Troubleshooting](Troubleshooting)
+- [Notas Adicionales](Notas-Adicionales)
+- [Referencias](Referencias)
+
 
 ---
 
