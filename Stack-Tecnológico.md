@@ -248,13 +248,14 @@ export class AdminDocenteService {
 ```
 
 ## Componente AdminDocente  
-Propiedades principales:
+
+### Propiedades principales:
 - docentesCarga: DocenteCarga[] = []     // Array de datos de carga
 - cargandoDatos = false                  // Estado de carga
 - errorCarga = ''                        // Mensaje de error
 - mostrarInformeCarga = false            // Visibilidad del informe
 
-##Métodos principales:
+### Métodos principales:
 - toggleInformeCarga(): Alternar visibilidad
 - cargarInformeCarga(): Obtener datos del API
 - obtenerEstadisticas(): Calcular estadísticas
