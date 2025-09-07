@@ -1,3 +1,5 @@
+## Sprint 1 (12/05 al 16/05)
+
 ### 🗓️ Daily - 29 de abril, 22:00 hs
 
 **Participantes:** Todos los integrantes del equipo.
@@ -13,7 +15,6 @@ Otro tema abordado fue el uso de **GitFlow** como estrategia para organizar el r
 Además, se analizó en conjunto un documento que detalla las **tareas ya completadas** y aquellas que aún están **pendientes**.
 
 Finalmente, se inició el trabajo con las **Historias de Usuario**, con el objetivo de preparar la **reunión de planificación (planning)**, la cual fue programada para el día **sábado 3 de mayo**.
-
 
 
 ## 🗓️ Planning - 4 de mayo
@@ -41,8 +42,6 @@ En lugar de dividir el proyecto en pequeñas tareas, se optó por trabajar **por
 
 Este nuevo enfoque busca mejorar la **organización, la responsabilidad compartida** y la **coherencia del desarrollo** de cada parte del proyecto.
 
-
-
 ## 🗓️ Daily – 13 de mayo, 22:00 hs
 
 **Participantes:**
@@ -63,7 +62,6 @@ Durante esta daily, cada integrante compartió el estado actual de su trabajo, l
 - Cada miembro indicó en qué parte del desarrollo está trabajando actualmente, incluyendo tareas relacionadas con **desarrollo, documentación o pruebas**, según el rol asignado.
 
 - Se definieron las **tareas a abordar en los próximos días**, con especial foco en **mantener el ritmo del Sprint** y **anticipar posibles bloqueos** que puedan afectar el cumplimiento de los objetivos.
-
 
 
 ## 🗓️ Retrospectiva - 28 de mayo, 14:30 hs
@@ -89,7 +87,7 @@ Todos los  miembros del equipo.
 
 [Mural de la retro](https://app.mural.co/t/procoders6468/m/procoders6468/1747696503485/8f0b0ce5d5c4d27e40e67ef0693c65f3241dba90)
 
-
+##  Sprint 2 (20/05 al 06/06)
 
 ## 🗓️ Daily Meeting - 3 de junio
 
@@ -109,7 +107,7 @@ Durante la daily, cada integrante compartió los **avances individuales** en rel
 
 
 ***
-
+## Sprint 3 (18/08 al 24/08)
 
 # 🗓️ Planning - 12 de agosto
 
@@ -133,7 +131,7 @@ A partir de las estimaciones, se acordó la distribución de tareas entre los in
 
 La reunión concluyó con el acuerdo de mantener comunicación durante la semana para dar seguimiento a los avances y resolver bloqueos. Se definió que cada integrante será responsable de su tarea principal, y que todos colaborarán en la documentación y el mantenimiento del Kanban.
 
-
+## Sprint 4 (26/08 al 02/09)
 # 🗓️ Planning - 26 de agosto
 
 Hora: 22:00 hs
