@@ -60,7 +60,7 @@
 ---
 
 ## ✅ Definición of Done
-- Definicion of Done] (https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done)
+- [Definicion of Done] (https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done)
 - [Sprint 2](Sprint-2)
 - [Sprint 3](Sprint-3)
 - [Sprint 4](Sprint-4)
