@@ -1,5 +1,7 @@
 ### 📌 Definition of Done (DoD) - ProCoders
 
+📌 Este documento evoluciona sprint a sprint para reflejar los criterios de calidad acordados por el equipo.
+
 Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con los siguientes criterios:
 
 ## 1. ✔ Desarrollo Técnico
@@ -45,5 +47,11 @@ Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con l
 🔲 La funcionalidad está desplegada en el entorno de staging o producción.
 
 🔲 El equipo fue notificado sobre la nueva versión disponible.
+
+## 📜 Histórico de cambios
+
+- **Sprint 2** → Agregar nuevos lineamientos.  
+- **Sprint 3** → Agregar nuevos lineamientos. 
+- **Sprint 4** → Agregar nuevos lineamientos.
 
 
