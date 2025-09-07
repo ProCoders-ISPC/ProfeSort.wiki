@@ -89,20 +89,13 @@
 
 ---
 
-### 📰 Novedades del Equipo
-#### 🏁 Sprint 1 (12/05 al 16/05)
-- [📅 Daily - 29 de abril](Novedades-del-equipo#Sprint-1-#Daily-29-abril)
-- [📅 Planning - 4 de mayo](Novedades-del-equipo#Sprint-1-#Planning-4-mayo)
-- [🔄 Cambio de estrategia](Novedades-del-equipo#Sprint-1-#Cambio-de-estrategia)
-- [📅 Daily - 13 de mayo](Novedades-del-equipo#Sprint-1-#Daily-13-mayo)
-- [🔍 Retro - 28 de mayo](Novedades-del-equipo#Sprint-1-#Retro-28-mayo)
+### 📰 Ceremonias y artefactos Scrum
+#### 🏁 [Sprint 1 (12/05 al 16/05)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo/_edit#sprint-1-1205-al-1605)
 
-#### 🏁 Sprint 2 (20/05 al 06/06)
-- [📅 Daily - 3 de junio](Novedades-del-equipo#Sprint-2-#Daily-3-junio)
 
-#### 🏁 Sprint 3 (18/08 al 24/08)
-- [📅 Planning - 12 de agosto](Novedades-del-equipo#Sprint-3-#Planning-12-agosto)
+#### 🏁 [Sprint 2 (20/05 al 06/06)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-2-2005-al-0606)
 
-#### 🏁 Sprint 4 (26/08 al 02/09)
-- [📅 Planning - 26 de agosto](Novedades-del-equipo#Sprint-4-#Planning-26-agosto)
-- [📅 Daily - 2 de septiembre](Novedades-del-equipo#Sprint-4-#Daily-2-septiembre)
+#### 🏁 [Sprint 3 (18/08 al 24/08)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-3-1808-al-2408)
+
+#### 🏁 [Sprint 4 (26/08 al 02/09)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-4-2608-al-0209)
+
