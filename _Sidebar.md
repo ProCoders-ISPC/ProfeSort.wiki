@@ -54,7 +54,8 @@
 ---
 
 ## 🎨 Maquetado Figma
-- [Maquetado en Figma](Maquetado-Figma)
+- [Maquetado en Figma](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%A8-Maquetado-Figma)
+* [Figma] (https://www.figma.com/proto/JQxsNF8m9M7C0zU8hawxFl/PROFESORT?node-id=204-2&t=SEzQdvdi2lqrBPKI-1)
 
 ---
 
