@@ -17,7 +17,7 @@
 ---
 
 ## 👥 Equipo de Desarrolladores
-- [Equipo ProCoders](Equipo-ProCoders)
+- [Equipo de desarrolladores](Equipo-de-desarrolladores)
 
 ---
 
