@@ -21,9 +21,8 @@
 ---
 
 ## 🛠️ Stack Tecnológico
-- 
 
-- [Frontend](Frontend)
+- [Frontend](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Stack-Tecnol%C3%B3gico#-stack-tecnol%C3%B3gico)
 - [Backend](Backend)
 - [Herramientas](Herramientas)
 
