@@ -2,7 +2,7 @@
 
 - 🏠 [Home](Home)
   - [Bienvenida / Introducción](Home#bienvenida--introducción)
-  - [Equipo ProCoders](Home#equipo-procoders)
+  - [Equipo ProCoders](equipo-de-desarrolladores)
   - [Objetivos del Proyecto](Home#objetivos-del-proyecto)
 
 ---
