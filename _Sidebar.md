@@ -2,7 +2,7 @@
 
 ## 🏠 Home
 - [🚀 Proyecto FullStack](Home)
-- [📋 Información del Proyecto](Información-del-Proyecto)
+- [📋 Información del Proyecto](Home#Información-del-Proyecto)
 - [🎯 Objetivos del Proyecto](Objetivos-del-Proyecto)
 
 ---
