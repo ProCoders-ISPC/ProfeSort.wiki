@@ -26,6 +26,9 @@
 - [Backend](Backend)
 - [Herramientas](Herramientas)
 
+---
+## 📘 Documentación Técnica
+
 ### 📊 Informe de Carga Docente - Documentación Técnica
 - [Descripción General](Descripcion-General)
 - [Arquitectura del Sistema](Arquitectura-del-Sistema)
