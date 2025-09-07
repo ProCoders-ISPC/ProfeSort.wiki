@@ -8,7 +8,7 @@
 ---
 
 ## 💻 Desarrollo
-  - [🌐 HTML Semántico](Desarrollo#HTML-Semántico)
+  - [🌐 HTML Semántico](HTML-Semántico)
   - [🎨 Convención de Nombres en CSS con BEM](Convención-BEM)
   - [🐍 Convención de Nombres en Python y Django](Convención-Python-Django)
   - [⚡ Nomenclatura Angular](Nomenclatura-Angular)
