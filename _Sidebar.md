@@ -90,7 +90,7 @@
 ---
 
 ### 📰 Ceremonias y artefactos Scrum
-#### 🏁 [Sprint 1 (12/05 al 16/05)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo/_edit#sprint-1-1205-al-1605)
+#### 🏁 [Sprint 1 (12/05 al 16/05)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-1-1205-al-1605)
 
 
 #### 🏁 [Sprint 2 (20/05 al 06/06)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-2-2005-al-0606)
