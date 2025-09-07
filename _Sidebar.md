@@ -12,8 +12,7 @@
   - [🎨 Convención de Nombres en CSS con BEM](Convención-BEM)
   - [🐍 Convención de Nombres en Python y Django](Convención-Python-Django)
   - [⚡ Nomenclatura Angular](Nomenclatura-Angular)
-  - [📁 Archivos y Carpetas](Archivos-y-Carpetas)
-  - [✅ Buenas Prácticas](Buenas-Prácticas)
+ 
 
 ---
 
