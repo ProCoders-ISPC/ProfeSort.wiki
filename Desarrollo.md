@@ -1,22 +1,5 @@
 #### 🛠 *Desarrollo*
-- [🌐 HTML Semántico](#html-semantico)
-- [🎨 Convención BEM para CSS](#bem-css)
-- [🐍 Convención Python/Django](#python-django)
-- [⚡ Nomenclatura Angular](#angular)
 
-</td>
-</tr>
-</table>
-
----
-
-
-
----
-
-### <a name="convenciones"></a> Convenciones de nomenclatura y escritura del proyecto
-
-Aquí puedes añadir una introducción general a las convenciones si lo deseas, antes de entrar en los detalles de cada tecnología.
 
 ### <a name="html-semantico"></a> 🌐 HTML Semántico
 
