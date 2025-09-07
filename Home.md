@@ -28,5 +28,7 @@
 
 ---
 ## 🎯 *Objetivos del Proyecto*
+
+ProfeSort es un sistema de gestión digital integral diseñado para el Plan FinEs, con el objetivo de modernizar la administración académica. La plataforma optimiza el registro y la organización de estudiantes, docentes y materias, y ofrece información confiable para la toma de decisiones educativas.
 ---
 
