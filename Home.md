@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🚀  Proyecto FullStack
-### Equipo Procoders
+
 
 
 <img src="https://github.com/user-attachments/assets/7ea4c95b-ea07-425b-a2eb-3fb4b047b09d" alt="Procoders Logo" width="400">
