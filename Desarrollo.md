@@ -14,9 +14,7 @@
 
 ---
 
-### <a name="convenciones"></a> Convenciones de nomenclatura y escritura del proyecto
 
-Aquí puedes añadir una introducción general a las convenciones si lo deseas, antes de entrar en los detalles de cada tecnología.
 
 ### <a name="html-semantico"></a> 🌐 HTML Semántico
 
