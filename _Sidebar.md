@@ -53,9 +53,9 @@
 ---
 
 ## 📌 Especificación de Requerimientos
-- [Requerimientos IEEE830](Especificación-de-Requerimientos#requerimientos-ieee830)
-- [Product Backlog](Especificación-de-Requerimientos#product-backlog)
-- [Casos de Uso](Especificación-de-Requerimientos#casos-de-uso)
+- [Requerimientos IEEE830](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos#requerimientos-ieee830)
+- [Product Backlog](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos#product-backlog)
+- [Casos de Uso](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos#diagrama-de-clases)
 
 ---
 
