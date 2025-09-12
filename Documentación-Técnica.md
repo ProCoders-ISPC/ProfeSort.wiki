@@ -1,18 +1,6 @@
 
 # 📊 Informe de Carga Docente - Documentación Técnica
 
-## Índice
-- Descripción General
-- Arquitectura del Sistema
-- Flujo de Generación del Informe
-- Formato de Datos
-- API Endpoints
-- Implementación Frontend
-- Configuración del Mock Server
-- Manejo de Errores
-- Ejemplos de Uso
-- Troubleshooting
-
 ---
 
 ## 📋 Descripción General
@@ -56,7 +44,7 @@ graph TD
 
 ## 🔄 Flujo de Generación del Informe
 
-1. Activación del Informe
+**1. Activación del Informe**
 
 
 // Usuario hace clic en "Ver Informe de Carga"
@@ -69,7 +57,7 @@ toggleInformeCarga(): void {
 }
 ```
 
-2. Solicitud de Datos
+**2. Solicitud de Datos**
 
 // Llamada al servicio para obtener datos
 ```
@@ -90,7 +78,7 @@ cargarInformeCarga(): void {
 }
 ```
 
-3. Procesamiento de Datos
+**3. Procesamiento de Datos**
 
 // Cálculo de estadísticas en tiempo real
 ```
@@ -103,7 +91,7 @@ obtenerEstadisticas() {
 }
 ```
 
-4. Renderización de la UI
+**4. Renderización de la UI**
 - Estadísticas generales: Cards con totales
 - Tabla detallada: Información por docente
 - Estados visuales: Loading, error, datos vacíos
@@ -241,8 +229,10 @@ export class AdminDocenteService {
 
 ## 🔧 Configuración del Mock Server
 
-Instalación:
+### Instalación
+```bash
 npm install -g json-server
+
 
 Estructura de archivos:
 ProfeSort/
@@ -251,14 +241,23 @@ ProfeSort/
 │   ├── routes.json      # Configuración de rutas (opcional)
 │   └── middleware.js    # Middleware personalizado (opcional)
 
-Ejecución:
-# Servidor básico
 ```
-json-server --watch mock-api/db.json --port 3001
-# Con configuración avanzada
-json-server --watch mock-api/db.json --routes mock-api/routes.json --port 3001
+
+## Ejecución:
+### Servidor básico
+
+```
+json-server --watch mock-api/db.json --port 3001 
+```
+
+### Con configuración avanzada
+```
+json-server --watch mock-api/db.json --routes mock-api/routes.json --port 3001 
+```
 
 Script en package.json:
+
+```
 {
   "scripts": {
     "mock-api": "json-server --watch mock-api/db.json --port 3001",
@@ -271,12 +270,12 @@ Script en package.json:
 
 ## ⚠️ Manejo de Errores
 
-Tipos de errores manejados:
-- Error de conexión (Status 0): "No se puede conectar al servidor. Verifique que el mock API esté ejecutándose en el puerto 3001."
-- Recurso no encontrado (Status 404): "Recurso no encontrado."
-- Error del servidor (Status 500): "Error interno del servidor."
+### Tipos de errores manejados:
+- Error de conexión (**Status 0**): "No se puede conectar al servidor. Verifique que el mock API esté ejecutándose en el puerto 3001."
+- Recurso no encontrado (**Status 404**): "Recurso no encontrado."
+- Error del servidor (**Status 500**): "Error interno del servidor."
 
-Estrategia:
+### Estrategia:
 - Retry automático (1 reintento)
 - Mensajes descriptivos
 - Logging (console.error)
@@ -309,25 +308,25 @@ Estrategia:
 
 ## 🔍 Troubleshooting
 
-Problema: "Error de conexión"  
+**Problema: "Error de conexión"  **
 Solución:
 - Verificar server en puerto 3001
 - Comprobar db.json válido
 - Revisar CORS  
 curl http://localhost:3001/carga
 
-Problema: "Property does not exist"  
+**Problema: "Property does not exist"  **
 Solución:
 - Revisar métodos implementados
 - Comprobar imports
 - Revisar interfaces
 
-Problema: "JSON Server options not supported"  
+**Problema: "JSON Server options not supported" ** 
 Solución:
 - Instalar versión: npm install -g json-server@0.17.4
 - Usar JSON simplificado
 
-Problema: "Datos no se muestran"  
+**Problema: "Datos no se muestran"  **
 Solución:
 - Revisar estructura de db.json
 - Comprobar URL del servicio
