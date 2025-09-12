@@ -22,9 +22,8 @@
 
 ## 🛠️ Stack Tecnológico
 
-- [Frontend](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Stack-Tecnol%C3%B3gico#-stack-tecnol%C3%B3gico)
-- [Backend](Backend)
-- [Herramientas](Herramientas)
+- [Tecnologías](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Stack-Tecnol%C3%B3gico#-stack-tecnol%C3%B3gico)
+
 
 ---
 ## 📘 Documentación Técnica
@@ -40,10 +39,10 @@
 ---
 
 ## ✅ Definición of Done
-- [Definicion of Done](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done)
-- [Sprint 2](Sprint-2)
-- [Sprint 3](Sprint-3)
-- [Sprint 4](Sprint-4)
+- [Sprint 1](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done)
+- [Sprint 2](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#sprint-2)
+- [Sprint 3](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#sprint-3)
+- [Sprint 4](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#sprint-3)
 - [Sprint 5](Sprint-5)
 
 
