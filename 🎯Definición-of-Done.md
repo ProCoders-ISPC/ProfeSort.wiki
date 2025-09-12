@@ -48,10 +48,165 @@ Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con l
 
 🔲 El equipo fue notificado sobre la nueva versión disponible.
 
-## 📜 Histórico de cambios
 
-- **Sprint 2** → Agregar nuevos lineamientos.  
-- **Sprint 3** → Agregar nuevos lineamientos. 
-- **Sprint 4** → Agregar nuevos lineamientos.
+---
+
+---
+
+# 📜 Histórico de cambios
+
+# **Sprint 2** 
+
+📌 Definition of Done (DoD)
+
+Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con:
+
+## 1. ✔ Desarrollo Técnico
+
+🔲 El código fue versionado en la rama main e integra maquetado estático responsive (HTML + CSS + Bootstrap).
+
+🔲 Se incluye el portafolio individual de cada integrante, con diseño propio.
+
+🔲 El código mantiene consistencia en la estructura de carpetas (maqueta) y sigue convenciones de estilo.
+
+🔲 No se introdujeron errores en páginas ya construidas.
+
+## 2.🧪 Pruebas
+
+🔲 Se verificó la responsividad de las vistas en dispositivos móviles y navegadores estándar.
+
+🔲 Al menos un integrante distinto validó la funcionalidad (revisión cruzada).
+
+## 3.🎨 Diseño
+
+🔲 Las páginas (Home, Registro/Login, Gestión de Contenido, Dashboard, Quiénes Somos, Portafolios) mantienen coherencia visual.
+
+🔲 El diseño es responsive y accesible.
+
+🔲 Textos y etiquetas en la UI revisados sin errores ortográficos.
+
+## 4.📘 Documentación
+
+🔲 Wiki actualizada con: IEEE830 + Historias de Usuario + Criterios de Aceptación + Novedades de Equipo + Ceremonias Scrum.
+
+🔲 Se documentaron los issues y milestones del Sprint 2.
+
+## 5.🔒 Seguridad y Accesos
+
+🔲 El acceso básico a formularios de registro/login respeta validaciones mínimas.
+
+## 6.🚀 Despliegue / Entregables
+
+🔲 El código está en la carpeta maqueta (rama main) junto con el Readme actualizado.
+
+🔲 El tablero Kanban actualizado refleja el estado de las tareas.
+
+---
+
+## **Sprint 3** 
+
+📌 Definition of Done (DoD)
+
+Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con:
+
+### 1.✔ Desarrollo Técnico
+
+🔲 El código fue desarrollado en Angular (SPA estática) y versionado en la rama main.
+
+🔲 Se implementó el sistema de routing (navegación entre páginas).
+
+🔲 Formularios reactivos con validaciones: login, registro, CRUD (alta).
+
+🔲 CRUD inicial implementado (alta de datos) en la sección de Gestión de Contenido.
+
+🔲 Se respetó la modularidad de componentes Angular.
+
+### 2.🧪 Pruebas
+
+🔲 Se verificó la navegación SPA en navegadores estándar.
+
+🔲 Formularios reactivos validados en ingreso de datos.
+
+🔲 Revisión cruzada por otro integrante del equipo.
+
+### 3.🎨 Diseño
+
+🔲 Las páginas cumplen con la estética definida y mantienen diseño responsive.
+
+🔲 Los formularios y la navegación son claros e intuitivos.
+
+### 4.📘 Documentación
+
+🔲 Wiki actualizada con: IEEE830 + Historias de Usuario + Criterios de Aceptación + Novedades de Equipo + Ceremonias Scrum.
+
+🔲 Issues y Milestone del Sprint 3 actualizados en GitHub.
+
+🔲 Readme actualizado, Release v0.1.0-alpha creado según SemVer.
+
+🔲 Sistema de Branching actualizado incluyendo rama release.
+
+### 5.🔒 Seguridad y Accesos
+
+🔲 Validaciones implementadas en formularios de login y registro.
+
+### 6.🚀 Despliegue / Entregables
+
+🔲 Carpeta frontend (Angular) creada en el repositorio (rama main).
+
+🔲 Release publicado en GitHub con descripción de cambios.
+
+🔲 Tablero Kanban actualizado con el estado real de los issues.
+
+
+---
+## **Sprint 4**
+
+📌 Definition of Done (DoD) – Sprint 4
+
+Una Historia de Usuario o funcionalidad se considera “Hecha” cuando cumple con:
+
+### 1.✔ Desarrollo Técnico
+
+🔲 Código en Angular conectado a una API REST (httpClient) → sin datos hardcodeados.
+
+🔲 CRUD implementado con verbos HTTP correctos (GET/POST/PUT/DELETE).
+
+🔲 Diseño de Base de Datos entregado: modelo conceptual, lógico, físico + script SQL.
+
+🔲 Estructura de código clara y modular en frontend (Angular).
+
+### 2.🧪 Pruebas
+
+🔲 Peticiones API verificadas con datos reales de prueba.
+
+🔲 Revisión cruzada por otro integrante (validación de consumo correcto de datos).
+
+### 3.🎨 Diseño
+
+🔲 Páginas mantienen diseño responsive y navegación fluida.
+
+🔲 Formularios validan datos antes de enviarlos a la API.
+
+### 4.📘 Documentación
+
+🔲 Wiki actualizada con: IEEE830, Historias de Usuario, Criterios de Aceptación, Novedades de Equipo, Ceremonias Scrum.
+
+🔲 Issues y Milestone del Sprint 4 actualizados.
+
+🔲 Readme actualizado + Release v0.2.0-alpha creado (SemVer).
+
+### 5.🔒 Seguridad y Accesos
+
+🔲 Validaciones mínimas en formularios para prevenir datos inválidos.
+
+🔲 Acceso a funcionalidades controlado por rol (Docente/Admin, si aplica).
+
+### 6.🚀 Entregables
+
+🔲 Carpeta frontend (Angular) en la rama main.
+
+🔲 Script SQL de la base de datos incluido.
+
+🔲 Kanban actualizado.
 
 
