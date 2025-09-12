@@ -7,11 +7,8 @@
 ---
 
 ## 💻 Desarrollo
-  - [🌐 HTML Semántico](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Desarrollo)
-  - [🎨 Convención de Nombres en CSS con BEM](Convención-BEM)
-  - [🐍 Convención de Nombres en Python y Django](Convención-Python-Django)
-  - [⚡ Nomenclatura Angular](Nomenclatura-Angular)
- 
+  - [⚡Nomenclatura y Convenciones](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Desarrollo)
+
 
 ---
 
