@@ -14,6 +14,8 @@ El diseño se realizó en ChartDB, una aplicación online que permite crear diag
 
 <img width="1204" height="488" alt="image" src="https://github.com/user-attachments/assets/65140d62-22a8-4bfa-bf19-e88e71d6d5e9" />
 
+# Script de creación de la base de datos #
+Este script corresponde a la implementación final del modelo físico en el motor de base de datos PostgreSQL. Define las tablas, claves primarias, claves foráneas, restricciones y tipos de datos que permitirán almacenar y organizar la información del sistema académico.
 
 ```
 CREATE TABLE Usuario (
