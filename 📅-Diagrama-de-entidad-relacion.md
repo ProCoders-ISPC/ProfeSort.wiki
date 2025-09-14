@@ -16,7 +16,7 @@ El diseño se realizó en ChartDB, una aplicación online que permite crear diag
 
 # Script de creación de la base de datos #
 Este script corresponde a la implementación final del modelo físico en el motor de base de datos PostgreSQL. Define las tablas, claves primarias, claves foráneas, restricciones y tipos de datos que permitirán almacenar y organizar la información del sistema académico.
-
+El script fue desarrollado y ejecutado en pgAdmin 4, la interfaz oficial de PostgreSQL que permite gestionar servidores, bases de datos y consultas SQL de manera visual.
 ```
 CREATE TABLE Usuario (
     dni INT PRIMARY KEY,
