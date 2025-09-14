@@ -13,3 +13,77 @@ El diseño se realizó en ChartDB, una aplicación online que permite crear diag
 [Diagrama Físico : ProfeSort](https://docs.google.com/document/d/1NFgM61kayOXwtaNSRhPeprZMP_J8HxH0VFVj5mh0AjU/edit?usp=sharing)
 
 <img width="1204" height="488" alt="image" src="https://github.com/user-attachments/assets/65140d62-22a8-4bfa-bf19-e88e71d6d5e9" />
+
+
+```
+CREATE TABLE Usuario (
+    dni INT PRIMARY KEY,
+    nombre VARCHAR(50) NOT NULL,
+    apellido VARCHAR(50) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    contrasena VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE Estudiante (
+    dni INT PRIMARY KEY,
+    legajo INT UNIQUE NOT NULL,
+    direccion VARCHAR(100),
+    telefono VARCHAR(20),
+    curso VARCHAR(50),
+    FOREIGN KEY (dni) REFERENCES Usuario(dni)
+);
+
+CREATE TABLE Docente (
+    dni INT PRIMARY KEY,
+    legajo INT UNIQUE NOT NULL,
+    estado BOOLEAN NOT NULL,
+    FOREIGN KEY (dni) REFERENCES Usuario(dni)
+);
+
+CREATE TABLE Administrador (
+    dni INT PRIMARY KEY,
+    FOREIGN KEY (dni) REFERENCES Usuario(dni)
+);
+
+CREATE TABLE Materia (
+    idMateria SERIAL PRIMARY KEY,
+    nombre VARCHAR(50) NOT NULL,
+    horasSemanales INT,
+    anioCursado INT,
+    codigo VARCHAR(20) UNIQUE NOT NULL,
+    estado BOOLEAN NOT NULL,
+    dniDocente INT,
+    FOREIGN KEY (dniDocente) REFERENCES Docente(dni)
+);
+
+CREATE TABLE Asignacion (
+    idAsignacion SERIAL PRIMARY KEY,
+    fechaInscripcion DATE NOT NULL,
+    estado BOOLEAN NOT NULL,
+    dniEstudiante INT,
+    idMateria INT,
+    FOREIGN KEY (dniEstudiante) REFERENCES Estudiante(dni),
+    FOREIGN KEY (idMateria) REFERENCES Materia(idMateria)
+);
+
+CREATE TABLE Calificacion (
+    idCalificacion SERIAL PRIMARY KEY,
+    nota NUMERIC(5,2) NOT NULL,
+    descripcion TEXT,
+    fecha DATE NOT NULL,
+    idAsignacion INT,
+    dniDocente INT,
+    FOREIGN KEY (idAsignacion) REFERENCES Asignacion(idAsignacion),
+    FOREIGN KEY (dniDocente) REFERENCES Docente(dni)
+);
+
+CREATE TABLE Asistencia (
+    idAsistencia SERIAL PRIMARY KEY,
+    fecha DATE NOT NULL,
+    presente BOOLEAN NOT NULL,
+    idAsignacion INT,
+    dniDocente INT,
+    FOREIGN KEY (idAsignacion) REFERENCES Asignacion(idAsignacion),
+    FOREIGN KEY (dniDocente) REFERENCES Docente(dni)
+);
+```
