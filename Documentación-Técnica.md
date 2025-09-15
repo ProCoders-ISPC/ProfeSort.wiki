@@ -229,42 +229,52 @@ export class AdminDocenteService {
 
 ## 🔧 Configuración del Mock Server
 
-### Instalación
-```bash
-npm install -g json-server
+## Estructura del Proyecto Mock API
 
-
-Estructura de archivos:
+```
 ProfeSort/
 ├── mock-api/
-│   ├── db.json          # Base de datos JSON
-│   ├── routes.json      # Configuración de rutas (opcional)
-│   └── middleware.js    # Middleware personalizado (opcional)
+│   ├── db.json              # Base de datos JSON
+│   ├── routes.json          # Configuración de rutas personalizadas  
+│   ├── middleware.js        # Middlewares personalizados (CORS, etc.)
+│   └── package.json         # Configuración del proyecto mock
 
 ```
 
-## Ejecución:
-### Servidor básico
+## Instalación y Configuración
 
-```
-json-server --watch mock-api/db.json --port 3001 
-```
-
-### Con configuración avanzada
-```
-json-server --watch mock-api/db.json --routes mock-api/routes.json --port 3001 
+### Instalación
+```bash
+cd mock-api
+npm install
 ```
 
-Script en package.json:
-
-```
+### Configuración avanzada con package.json
+```json
 {
+  "name": "profesort-mock-api",
+  "version": "1.0.0",
+  "description": "Mock API para ProfeSort",
   "scripts": {
-    "mock-api": "json-server --watch mock-api/db.json --port 3001",
-    "dev:with-mock": "concurrently \"npm run mock-api\" \"ng serve\""
+    "start": "npx json-server@0.17.4 --watch db.json --routes routes.json --middlewares middleware.js --port 3001",
+    "dev": "npm start"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
   }
 }
 ```
+
+### Ejecución mejorada
+
+```bash
+# Desde el directorio mock-api
+npm start
+
+# O directamente
+npx json-server@0.17.4 --watch db.json --routes routes.json --middlewares middleware.js --port 3001
+```
+
 
 ---
 
