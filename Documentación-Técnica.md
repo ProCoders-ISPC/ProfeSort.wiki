@@ -229,52 +229,95 @@ export class AdminDocenteService {
 
 ## 🔧 Configuración del Mock Server
 
+## Puertos Múltiples
+El proyecto utiliza **dos instancias** del mock-api para diferentes propósitos:
+
+- **Puerto 3000**: API general del sistema
+- **Puerto 3001**: API específica para Informe de Carga Docente
+
 ## Estructura del Proyecto Mock API
 
 ```
 ProfeSort/
 ├── mock-api/
-│   ├── db.json              # Base de datos JSON
+│   ├── db.json              # Datos generales (puerto 3000)
+│   ├── db-carga.json        # Datos de carga docente (puerto 3001)
 │   ├── routes.json          # Configuración de rutas personalizadas  
 │   ├── middleware.js        # Middlewares personalizados (CORS, etc.)
 │   └── package.json         # Configuración del proyecto mock
-
 ```
 
 ## Instalación y Configuración
 
-### Instalación
+### Instalación de dependencias
 ```bash
 cd mock-api
-npm install
+npm install json-server@0.17.4 concurrently --save
 ```
 
-### Configuración avanzada con package.json
+### Configuración del package.json
 ```json
 {
   "name": "profesort-mock-api",
   "version": "1.0.0",
   "description": "Mock API para ProfeSort",
   "scripts": {
-    "start": "npx json-server@0.17.4 --watch db.json --routes routes.json --middlewares middleware.js --port 3001",
+    "start": "concurrently \"npm run api-general\" \"npm run api-carga\"",
+    "api-general": "npx json-server@0.17.4 --watch db.json --routes routes.json --middlewares middleware.js --port 3000",
+    "api-carga": "npx json-server@0.17.4 --watch db-carga.json --routes routes.json --middlewares middleware.js --port 3001",
     "dev": "npm start"
   },
   "dependencies": {
-    "json-server": "^0.17.4"
+    "json-server": "^0.17.4",
+    "concurrently": "^8.2.0"
   }
 }
 ```
 
-### Ejecución mejorada
+## Ejecución
 
+### Opción 1: Ambos servidores simultáneamente
 ```bash
-# Desde el directorio mock-api
-npm start
-
-# O directamente
-npx json-server@0.17.4 --watch db.json --routes routes.json --middlewares middleware.js --port 3001
+cd mock-api
+npm install
+npm start  # Levanta puerto 3000 y 3001 a la vez
 ```
 
+### Opción 2: Servidores individuales
+```bash
+# Terminal 1 - API General (puerto 3000)
+cd mock-api
+npm run api-general
+
+# Terminal 2 - API Carga (puerto 3001)  
+cd mock-api
+npm run api-carga
+```
+
+### Opción 3: Comandos directos
+```bash
+# Terminal 1 - API General
+cd mock-api
+npx json-server@0.17.4 --watch db.json --routes routes.json --middlewares middleware.js --port 3000
+
+# Terminal 2 - API Carga Docente
+cd mock-api
+npx json-server@0.17.4 --watch db-carga.json --routes routes.json --middlewares middleware.js --port 3001
+```
+
+## URLs de Acceso
+- **API General**: `http://localhost:3000`
+- **API Carga Docente**: `http://localhost:3001/carga`
+
+## Verificación
+Para comprobar que ambos servidores están funcionando:
+```bash
+# Verificar puerto 3000
+curl http://localhost:3000
+
+# Verificar puerto 3001
+curl http://localhost:3001/carga
+```
 
 ---
 
