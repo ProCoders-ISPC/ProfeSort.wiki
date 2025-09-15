@@ -89,3 +89,30 @@ CREATE TABLE Asistencia (
     FOREIGN KEY (dniDocente) REFERENCES Docente(dni)
 );
 ```
+## Consultas SQL: ##
+
+### Materias más demandadas (las que tienen más inscripciones) ###
+```
+SELECT m.nombre, COUNT(a.idAsignacion) AS total_inscripciones
+FROM Materia m
+JOIN Asignacion a ON m.idMateria = a.idMateria
+GROUP BY m.nombre
+ORDER BY total_inscripciones DESC
+LIMIT 5; -- las 5 más demandadas
+```
+### Inscripciones por materia (todas las materias con su cantidad de inscriptos) ###
+```
+SELECT m.nombre, COUNT(a.dniEstudiante) AS cantidad_estudiantes
+FROM Materia m
+LEFT JOIN Asignacion a ON m.idMateria = a.idMateria
+GROUP BY m.nombre
+ORDER BY m.nombre;
+```
+### Inscripciones por año de cursado ###
+```
+SELECT m.anioCursado, COUNT(a.idAsignacion) AS total_inscripciones
+FROM Materia m
+JOIN Asignacion a ON m.idMateria = a.idMateria
+GROUP BY m.anioCursado
+ORDER BY m.anioCursado;
+```
