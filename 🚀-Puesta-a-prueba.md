@@ -5,17 +5,6 @@ Esto se logra gracias a una **API simulada (mock-api)**, que utiliza un archivo 
 
 ---
 
-## 📘 Para docentes
-
-### ¿Qué es?
-Es una simulación de servidor que hace que la app funcione como si tuviera una base de datos real.  
-Los datos (**estudiantes, docentes, materias**) están en un archivo llamado `db.json`.
-
-### ¿Por qué es útil?
-- No hay que instalar nada complicado.  
-- Los datos son de prueba y se pueden modificar fácilmente.  
-- Ideal para clases, prácticas y demostraciones.  
-
 ### ¿Qué debo saber?
 - Si se cierra la ventana/terminal donde corre la simulación, la app dejará de mostrar datos.  
 - Los datos pueden cambiarse desde la app o directamente editando el archivo `db.json`.  
