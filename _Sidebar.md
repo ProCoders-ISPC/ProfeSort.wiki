@@ -3,12 +3,15 @@
 ## 🏠 Home
 - [🚀 Proyecto FullStack](https://github.com/ProCoders-ISPC/ProfeSort/wiki#-proyecto-fullstack)
 
+---
+
+## ▶️ Puesta a prueba
+- [Cómo ejecutar ProfeSort](https://github.com/ProCoders-ISPC/ProfeSort/wiki/🚀-Puesta-a-prueba)
 
 ---
 
 ## 💻 Desarrollo
-  - [⚡Nomenclatura y Convenciones](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Desarrollo)
-
+- [⚡Nomenclatura y Convenciones](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Desarrollo)
 
 ---
 
@@ -18,20 +21,17 @@
 ---
 
 ## 🛠️ Stack Tecnológico
-
 - [Tecnologías](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Stack-Tecnol%C3%B3gico#-stack-tecnol%C3%B3gico)
 
-
 ---
-## 📘 Documentación Técnica
 
+## 📘 Documentación Técnica
 ### 📊 [Informe de Carga Docente](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Documentaci%C3%B3n-T%C3%A9cnica#-informe-de-carga-docente---documentaci%C3%B3n-t%C3%A9cnica)
 
 ---
 
 ## 🎨 Maquetado Figma
 - [Maquetado en Figma](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%A8-Maquetado-Figma)
-
 
 ---
 
@@ -41,8 +41,6 @@
 - [Sprint 3](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#sprint-3)
 - [Sprint 4](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#sprint-3)
 - [Sprint 5](Sprint-5)
-
-
 
 ---
 
@@ -63,17 +61,10 @@
 
 ## 🌳 Sistema de Ramas
 - [Sistema de Ramas](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%96%87%EF%B8%8F-Sistema-de-ramas)
-
-
 ---
 
 ### 📰 Ceremonias y artefactos Scrum
 #### 🏁 [Sprint 1 (12/05 al 16/05)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-1-1205-al-1605)
-
-
 #### 🏁 [Sprint 2 (20/05 al 06/06)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-2-2005-al-0606)
-
 #### 🏁 [Sprint 3 (18/08 al 24/08)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-3-1808-al-2408)
-
 #### 🏁 [Sprint 4 (26/08 al 02/09)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-4-2608-al-0209)
-
