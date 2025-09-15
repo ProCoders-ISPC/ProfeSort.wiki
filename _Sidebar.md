@@ -5,10 +5,6 @@
 
 ---
 
-## ▶️ Puesta a prueba
-- [Cómo ejecutar ProfeSort](https://github.com/ProCoders-ISPC/ProfeSort/wiki/🚀-Puesta-a-prueba)
-
----
 
 ## 💻 Desarrollo
 - [⚡Nomenclatura y Convenciones](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Desarrollo)
