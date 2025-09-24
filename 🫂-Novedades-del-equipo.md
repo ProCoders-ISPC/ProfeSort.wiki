@@ -174,5 +174,12 @@ Queda pendiente completar la integración total con la API REST, eliminando dato
 
 También falta terminar de ajustar rutas privadas según roles mediante guards e interceptores, actualizar el modelo lógico/físico de la base de datos y reflejar estos cambios en la documentación de la Wiki y README.
 
+## 🗓️ Retrospectiva - 17 de septiembre, 18:00 hs
+
+[Padlet retro](https://padlet.com/karinaq38/retrospective-sprint-4-323pqjj5ojl7xpmj)
+
+
+
+
 
 
