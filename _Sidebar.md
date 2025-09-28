@@ -23,7 +23,7 @@
 
 ## 📘 Documentación Técnica
 ### 📊 [Informe de Carga Docente](https://github.com/ProCoders-ISPC/ProfeSort/wiki/Documentaci%C3%B3n-T%C3%A9cnica#-informe-de-carga-docente---documentaci%C3%B3n-t%C3%A9cnica)
-### 📂 [Base de Datos] (https://github.com/ProCoders-ISPC/ProfeSort/wiki/BASE-DE-DATOS)
+### 📂 [Base de datos](https://github.com/ProCoders-ISPC/ProfeSort/wiki/BASE-DE-DATOS)
 
 
 ---
