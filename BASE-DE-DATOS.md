@@ -3,6 +3,8 @@
 
 La base de datos de ProfeSort está diseñada para gestionar de manera eficiente la información académica y administrativa del sistema, permitiendo el registro y la relación entre usuarios, roles, materias y asignaciones docentes.
 
+![alt](https://drive.google.com/file/d/1tSUEzz4N3xLj2OPyF5aCHMBXqtnVw027/view?usp=sharing)
+
 ## Estructura principal
 La base de datos está compuesta por las siguientes tablas:
 
