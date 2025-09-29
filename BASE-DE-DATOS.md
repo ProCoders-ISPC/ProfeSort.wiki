@@ -53,16 +53,16 @@ estado: Estado de la asignación (Activa, Finalizada, etc.)
 Datos que se cargarán en la base de datos
 Al iniciar el sistema, se cargarán datos básicos y de prueba para facilitar el desarrollo y la administración:
 
-### Roles:
+* ### Roles:
 Se crearán los roles principales: ADMIN, DOCENTE y USUARIO.
 
-### Usuarios:
+* ### Usuarios:
 Se cargarán usuarios de ejemplo, incluyendo al menos un administrador y varios docentes, con sus datos personales y credenciales de acceso.
 
-### Materias:
+* ### Materias:
 Se registrarán materias comunes como Matemática, Lengua, Historia, etc., cada una con su código, área y nivel correspondiente.
 
-### Asignaciones:
+* ### Asignaciones:
 Se asignarán algunas materias a docentes de prueba, indicando la fecha de asignación y el estado (por ejemplo, "Activa").
 
 ## Objetivo
