@@ -46,7 +46,7 @@
 - [Diagrama de clases](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%85-Diagrama-de-clases)
 
 ## Diagrama de Entidad-Relación
-- [Diagrama de Entidad-Relacion](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%85-Diagrama-de-entidad-relacion)
+- [Diagrama de Entidad-Relacion](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%85-Diagrama-de-entidad-relaci%C3%B3n)
 
 ---
 
