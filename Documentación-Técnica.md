@@ -387,37 +387,89 @@ Solución:
 
 ---
 
+## 🧩 Aplicación del Principio de Inversión de Dependencias (DIP)
+
+## Principio seleccionado
+**Inversión de Dependencias (Dependency Inversion Principle - DIP)**
+
+---
+
+### 📘 Definición
+
+El Principio de Inversión de Dependencias establece que:
+
+> “Los módulos de alto nivel no deben depender de módulos de bajo nivel.  
+> Ambos deben depender de abstracciones.  
+> Las abstracciones no deben depender de los detalles, los detalles deben depender de las abstracciones.”
+
+En términos simples: el código no debería estar atado a implementaciones concretas, sino trabajar sobre **interfaces o capas intermedias** que permitan cambiar la implementación sin romper el sistema.
+
+---
+
+## 🔍 Identificación en el proyecto
+
+En el backend desarrollado con **Django REST Framework**, aplicamos este principio principalmente en la forma en que las **vistas (views)** se relacionan con los **serializers** y el sistema centralizado de **respuestas HTTP**.
+
+---
+
+## 📂 Fragmento de código identificado
+
+**Ubicación:** `backend/apps/gestion_academica/views.py`
+
+```python
+class MateriaListCreateView(APIView):
+    def get(self, request):
+        materias = Materia.objects.all()
+        serializer = MateriaSerializer(materias, many=True)
+        return success_response(data=serializer.data)
+    
+    def post(self, request):
+        serializer = MateriaSerializer(data=request.data)
+        if serializer.is_valid():
+            serializer.save()
+            return success_response(data=serializer.data, status_code=status.HTTP_201_CREATED)
+        return error_response(
+            error=serializer.errors,
+            message="Error al crear materia",
+            status_code=status.HTTP_400_BAD_REQUEST
+        )
+---
+
 ## 📝 Notas Adicionales
 
-**Rendimiento**
-- Carga inicial solo al abrir el informe
-- Estadísticas en tiempo real (cliente)
-- Considerar caché para datasets grandes
+### ⚙️ Rendimiento
+- Carga inicial solo al abrir el informe  
+- Estadísticas en tiempo real (cliente)  
+- Considerar caché para datasets grandes  
 
-**Futuras mejoras**
-- Filtros: depto, estado, fechas
-- Exportación: PDF, Excel, CSV
-- Paginación
-- Gráficos: Chart.js / D3
-- Tiempo real: WebSockets
+---
 
-**Seguridad**
-- En producción usar JWT
-- Validar datos en backend
-- Sanitización de inputs
-- Rate limiting en API
+### 🚀 Futuras mejoras
+- Filtros: depto, estado, fechas  
+- Exportación: PDF, Excel, CSV  
+- Paginación  
+- Gráficos: Chart.js / D3  
+- Tiempo real: WebSockets  
+
+---
+
+### 🔒 Seguridad
+- En producción usar JWT  
+- Validar datos en backend  
+- Sanitización de inputs  
+- Rate limiting en API  
 
 ---
 
 ## 📚 Referencias
-
-- [Angular HttpClient Documentation](https://angular.io/guide/http)
-- [JSON Server Documentation](https://github.com/typicode/json-server)
-- [RxJS Operators](https://rxjs.dev/guide/operators)
-- [Bootstrap Documentation](https://getbootstrap.com/docs/)
+- [Angular HttpClient Documentation](https://angular.io/guide/http)  
+- [JSON Server Documentation](https://github.com/typicode/json-server)  
+- [RxJS Operators](https://rxjs.dev/guide/operators)  
+- [Bootstrap Documentation](https://getbootstrap.com/docs/)  
 
 ---
 
-Última actualización: Septiembre 2025  
-Versión: 1.0  
-Autor: Equipo de Desarrollo ProCoders
+**Última actualización:** Octubre 2025  
+**Versión:** 1.0  
+**Autor:** Equipo de Desarrollo ProCoders
+
