@@ -179,7 +179,12 @@ También falta terminar de ajustar rutas privadas según roles mediante guards e
 [Padlet retro](https://padlet.com/karinaq38/retrospective-sprint-4-323pqjj5ojl7xpmj)
 
 
+# Sprint 5 (06/10 al 15/10)
+## 🗓️ Planning - 06 de agosto
+Hora: 22:00 hs
 
+
+Durante la reunión de planificación para el Sprint 5 se definió un nuevo alcance centrado en formalizar e implantar un workflow (flujo de trabajo) recomendado por la profesora. Se presentó un diagrama/propuesta creada en Canva, se debatió sobre él durante la reunión y, al cierre, se explicó y corrigió la versión final. Surgieron preguntas sobre el alcance que fueron discutidas en el momento y al finalizar ese bloque se continuó con otros temas como por ejemplo el proyecto de estadísticas derivado de ProfeSort. En base a esto se crearon nuevas issues para el Sprint y se agregaron las correcciones pendientes del anterior.
 
 
 
