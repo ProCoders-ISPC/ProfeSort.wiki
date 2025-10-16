@@ -1,6 +1,11 @@
-### 📌 Definition of Done (DoD) - ProCoders
+# 📌 Definition of Done (DoD) - ProCoders
+
 
 📌 Este documento evoluciona sprint a sprint para reflejar los criterios de calidad acordados por el equipo.
+
+
+---
+# **Sprint 1** 
 
 Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con los siguientes criterios:
 
@@ -51,13 +56,8 @@ Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con l
 
 ---
 
----
-
-# 📜 Histórico de cambios
 
 # **Sprint 2** 
-
-📌 Definition of Done (DoD)
 
 Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con:
 
@@ -103,9 +103,7 @@ Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con:
 
 ---
 
-## **Sprint 3** 
-
-📌 Definition of Done (DoD)
+# **Sprint 3** 
 
 Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con:
 
@@ -159,9 +157,7 @@ Una Historia de Usuario o funcionalidad se considera "Hecha" cuando cumple con:
 
 
 ---
-## **Sprint 4**
-
-📌 Definition of Done (DoD) – Sprint 4
+# **Sprint 4**
 
 Una Historia de Usuario o funcionalidad se considera “Hecha” cuando cumple con:
 
@@ -208,5 +204,65 @@ Una Historia de Usuario o funcionalidad se considera “Hecha” cuando cumple c
 🔲 Script SQL de la base de datos incluido.
 
 🔲 Kanban actualizado.
+
+
+---
+
+# Definition of Done (DoD) – Sprint Final
+
+Una Historia de Usuario o funcionalidad se considera “Hecha” cuando cumple con:
+
+## 1. ✔ Desarrollo Técnico
+
+🔲 El código utiliza la nueva sintaxis de Angular 20 (@if, @for) y componentes standalone.
+
+🔲 Guards de rutas implementados y probados para todos los roles (Admin, Docente).
+
+🔲 No quedan dependencias de datos hardcodeados ni mocks en producción.
+
+🔲 Se eliminaron archivos, rutas y componentes obsoletos o no utilizados.
+
+## 2. 🧪 Pruebas
+
+🔲 El código fue probado manualmente en los flujos críticos (login, registro, CRUD) y se documentaron los resultados. No se incorporaron pruebas unitarias automáticas en esta versión.
+
+🔲 Validación cruzada por al menos dos integrantes distintos (peer review doble).
+
+## 3. 🎨 Diseño
+
+🔲 Accesibilidad básica validada.
+
+🔲 Iconografía y estilos revisados para coherencia visual en todo el sistema.
+
+🔲 Responsive comprobado en dispositivos móviles y escritorio.
+
+## 4. 📘 Documentación
+
+🔲 Documentación técnica y funcional actualizada (README, Wiki, IEEE830, diagramas de arquitectura).
+
+🔲 Endpoints de la API documentados y probados (Postman).
+
+🔲 Registro de decisiones técnicas relevantes (en Wiki).
+
+## 5. 🔒 Seguridad y Accesos
+
+🔲 Validaciones de datos robustas en frontend y backend.
+
+🔲 Manejo seguro de credenciales.
+
+🔲 Pruebas de acceso indebido (intentos de saltar guards, manipulación de roles, etc.).
+
+## 6. 🚀 Despliegue y Entregables
+
+🔲 Release publicado con changelog detallado y versión según SemVer.
+
+🔲 El equipo fue notificado y la demo final fue realizada.
+
+## 7. 🏁 Cierre de Sprint/Proyecto
+
+🔲 Todas las historias del sprint están en estado “Done” en el tablero.
+
+🔲 Retrospectiva realizada y lecciones aprendidas documentadas.
+
 
 
