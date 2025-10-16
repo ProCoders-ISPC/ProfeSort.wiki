@@ -38,7 +38,7 @@
 - [Sprint 2](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#sprint-2)
 - [Sprint 3](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#sprint-3)
 - [Sprint 4](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#sprint-3)
-- [Sprint 5](Sprint-5)
+- [Sprint 5](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#definition-of-done-dod--sprint-final)
 
 ---
 ## 📐Modelado y Arquitectura
@@ -69,5 +69,5 @@
 #### 🏁 [Sprint 2 (20/05 al 06/06)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-2-2005-al-0606)
 #### 🏁 [Sprint 3 (18/08 al 24/08)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-3-1808-al-2408)
 #### 🏁 [Sprint 4 (26/08 al 02/09)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-4-2608-al-0209)
-#### 🏁 [Sprint 5 (06/10 al 15/10)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%8E%AFDefinici%C3%B3n-of-Done#definition-of-done-dod--sprint-final)
+#### 🏁 [Sprint 5 (06/10 al 15/10)](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%AB%82-Novedades-del-equipo#sprint-5-0610-al-1510)
 
