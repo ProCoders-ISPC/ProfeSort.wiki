@@ -8,13 +8,4 @@ El documento presenta el Product Backlog del sistema ProfeSort, estructurado med
 
 [Backlog](https://docs.google.com/spreadsheets/d/1bP-DGjFe2iuA_lQxU3aX3yEdDZU6qPpY/edit?usp=sharing&ouid=108520051562362127250&rtpof=true&sd=true)
 
-## Caso de Uso
-
-[Caso de Uso: ProfeSort](https://drive.google.com/file/d/12Rw0FOUmToYyWl0aR1O4fneV4Op4Fpi0/view?usp=sharing)
-
-## Diagrama de Clases
-Este diagrama fue elaborado utilizando la herramienta StarUML, un software especializado para modelado de sistemas orientados a objetos.
-El diagrama muestra una visión estructural del sistema de la plataforma estudiantil. En particular, se modelan las clases principales, sus atributos, métodos y las relaciones entre ellas.
-
-[Diagrama de Clases: ProfeSort](https://docs.google.com/document/d/1Z6hSCBfDanv7zv0e9_8Izv4KmgCSadEgbOgfKPjUhrU/edit?usp=sharing)
 
