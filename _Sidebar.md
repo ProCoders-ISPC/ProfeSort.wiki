@@ -41,19 +41,22 @@
 - [Sprint 5](Sprint-5)
 
 ---
+## 📐Modelado y Arquitectura
 
-## 📐 Diagrama de Clases
 - [Diagrama de clases](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%85-Diagrama-de-clases)
 
-## Diagrama de Entidad-Relación
 - [Diagrama de Entidad-Relacion](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%85-Diagrama-de-entidad-relaci%C3%B3n)
+
+- [Diagrama Relacional]()
+
+- [Casos de Uso](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos#diagrama-de-clases)
 
 ---
 
 ## 📌 Especificación de Requerimientos
 - [Requerimientos IEEE830](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos#requerimientos-ieee830)
 - [Product Backlog](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos#product-backlog)
-- [Casos de Uso](https://github.com/ProCoders-ISPC/ProfeSort/wiki/%F0%9F%93%8C-Especificaci%C3%B3n-de-Requerimientos#diagrama-de-clases)
+
 
 ---
 
