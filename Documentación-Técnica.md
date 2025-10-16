@@ -387,32 +387,33 @@ Solución:
 
 ---
 
-## 🧩 Aplicación del Principio de Inversión de Dependencias (DIP)
+## 🧩 Aplicación del Principio de Inversión de Dependencias (DIP) 
 
-## Principio seleccionado
-**Inversión de Dependencias (Dependency Inversion Principle - DIP)**
-
----
 
 ### 📘 Definición
 
-El Principio de Inversión de Dependencias establece que:
+El Principio de Inversión de Dependencias dice básicamente que:
 
-> “Los módulos de alto nivel no deben depender de módulos de bajo nivel.  
-> Ambos deben depender de abstracciones.  
-> Las abstracciones no deben depender de los detalles, los detalles deben depender de las abstracciones.”
+> “Los módulos de alto nivel no deberían depender directamente de los módulos de bajo nivel.  
+> Ambos deberían depender de **abstracciones**.  
+> Las abstracciones no deben depender de los detalles; los detalles deben depender de las abstracciones.”
 
-En términos simples: el código no debería estar atado a implementaciones concretas, sino trabajar sobre **interfaces o capas intermedias** que permitan cambiar la implementación sin romper el sistema.
-
----
-
-## 🔍 Identificación en el proyecto
-
-En el backend desarrollado con **Django REST Framework**, aplicamos este principio principalmente en la forma en que las **vistas (views)** se relacionan con los **serializers** y el sistema centralizado de **respuestas HTTP**.
+En palabras más simples: tu código **no debería estar atado a implementaciones concretas**. Es mejor trabajar sobre **interfaces o capas intermedias** para que puedas cambiar cómo se hacen las cosas sin romper todo lo demás.
 
 ---
 
-## 📂 Fragmento de código identificado
+## 🔍 Cómo lo aplicamos en el proyecto
+
+En nuestro backend con **Django REST Framework**, este principio aparece sobre todo en cómo las **vistas (views)** interactúan con los **serializers** y con nuestro sistema centralizado de **respuestas HTTP**.  
+
+Esto nos permite:
+- No depender directamente de cómo se serializan los datos.  
+- Cambiar la lógica de serialización o de respuesta sin afectar la vista.  
+- Mantener el código limpio y fácil de mantener.  
+
+---
+
+## 📂 Fragmento de código de ejemplo
 
 **Ubicación:** `backend/apps/gestion_academica/views.py`
 
@@ -433,35 +434,62 @@ class MateriaListCreateView(APIView):
             message="Error al crear materia",
             status_code=status.HTTP_400_BAD_REQUEST
         )
+
+---
+
+## 🔍 Análisis del Principio DIP
+
+### ¿Por qué este código cumple con DIP?
+
+#### 1. Abstracción de Respuestas HTTP
+La vista **no construye manualmente las respuestas HTTP**, sino que usa las funciones `success_response()` y `error_response()`.  
+Esto **desacopla la vista de los detalles de la respuesta**, cumpliendo DIP.
+
+## 2. Abstracción de Serialización
+La vista **no conoce cómo se transforma un objeto Materia a JSON**. Eso lo hace `MateriaSerializer`.  
+Cambiar la estructura del JSON solo requiere modificar el serializer, **sin tocar la vista**.
+
+---
+
+## 3. Uso de la clase base `APIView`
+Heredamos de `APIView`, que abstrae detalles de bajo nivel como:
+- Parseo de requests  
+- Manejo de diferentes tipos de contenido  
+- Autenticación y permisos  
+
+Así, la vista se enfoca solo en **la lógica de negocio**, mientras los detalles técnicos quedan manejados por la abstracción.
+
+**Resumen:** La vista depende de **abstracciones, no de implementaciones concretas**, logrando flexibilidad, menor acoplamiento y fácil mantenimiento.
+
 ---
 
 ## 📝 Notas Adicionales
 
 ### ⚙️ Rendimiento
 - Carga inicial solo al abrir el informe  
-- Estadísticas en tiempo real (cliente)  
-- Considerar caché para datasets grandes  
+- Estadísticas en tiempo real (lado cliente)  
+- Considerar **caché** si los datasets son grandes  
 
 ---
 
 ### 🚀 Futuras mejoras
-- Filtros: depto, estado, fechas  
-- Exportación: PDF, Excel, CSV  
-- Paginación  
-- Gráficos: Chart.js / D3  
-- Tiempo real: WebSockets  
+- Filtros por **departamento, estado y fechas**  
+- Exportación: **PDF, Excel, CSV**  
+- Paginación de resultados  
+- Gráficos dinámicos con **Chart.js o D3**  
+- Actualización en **tiempo real** usando **WebSockets**  
 
 ---
 
 ### 🔒 Seguridad
-- En producción usar JWT  
-- Validar datos en backend  
-- Sanitización de inputs  
-- Rate limiting en API  
+- Usar **JWT** en producción  
+- Validar todos los datos en backend  
+- Sanitización de inputs para evitar inyecciones  
+- Aplicar **rate limiting** en la API  
 
 ---
 
-## 📚 Referencias
+### 📚 Referencias
 - [Angular HttpClient Documentation](https://angular.io/guide/http)  
 - [JSON Server Documentation](https://github.com/typicode/json-server)  
 - [RxJS Operators](https://rxjs.dev/guide/operators)  
